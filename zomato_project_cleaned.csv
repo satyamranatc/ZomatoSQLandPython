@@ -1,0 +1,1795 @@
+user_id,name,city,restaurant,cuisine,amount,order_date,delivery_time,delivery_status
+991,User_991,delhi,Restaurant_198,Chinese,708.0155393053017,,67,Cancelled
+44,User_44,delhi,Restaurant_254,Indian,708.0155393053017,2026-03-28,20,Delayed
+306,User_306,delhi,Restaurant_151,Fast Food,708.0155393053017,2026-03-28,54,Delivered
+908,User_908,mumbai,Restaurant_128,Italian,996.0,2026-03-28,20,Delivered
+440,User_440,delhi,Restaurant_277,Italian,830.0,2026-03-28,35,Cancelled
+221,User_221,delhi,Restaurant_448,Indian,934.0,2026-03-28,24,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,24,Delayed
+963,User_963,delhi,Restaurant_428,Chinese,386.0,2026-03-28,20,Delivered
+522,User_522,delhi,Restaurant_366,Fast Food,708.0155393053017,,59,Cancelled
+169,User_169,mumbai,Restaurant_180,Indian,479.0,2026-03-28,55,Delivered
+187,User_187,,Restaurant_353,Indian,242.0,2026-03-28,48,Delayed
+432,User_432,mumbai,Restaurant_477,Indian,708.0155393053017,2026-03-28,20,Delivered
+529,User_529,delhi,Restaurant_137,Chinese,708.0155393053017,2026-03-28,49,Cancelled
+225,User_225,delhi,Restaurant_359,Fast Food,708.0155393053017,2026-03-28,21,Delayed
+224,User_224,delhi,Restaurant_74,Indian,708.0155393053017,,48,Cancelled
+520,User_520,delhi,Restaurant_88,Fast Food,1054.0,2026-03-28,71,Delivered
+786,User_786,delhi,Restaurant_467,Fast Food,708.0,2026-03-28,58,Cancelled
+624,User_624,delhi,Restaurant_43,Italian,326.0,2026-03-28,20,Cancelled
+534,User_534,,Restaurant_402,Chinese,708.0155393053017,2026-03-28,20,Delivered
+848,User_848,mumbai,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+654,User_654,delhi,Restaurant_175,Chinese,708.0155393053017,2026-03-28,38,Delayed
+231,User_231,delhi,Restaurant_374,Chinese,979.0,,36,Cancelled
+218,User_218,mumbai,Restaurant_352,Chinese,352.0,2026-03-28,20,Cancelled
+809,User_809,delhi,Restaurant_382,Indian,708.0155393053017,2026-03-28,74,Cancelled
+277,User_277,delhi,Restaurant_23,Chinese,270.0,2026-03-28,26,Delivered
+732,User_732,mumbai,Restaurant_237,Italian,565.0,2026-03-28,64,Delayed
+35,User_35,mumbai,Restaurant_218,Fast Food,708.0155393053017,,29,Cancelled
+883,User_883,delhi,Restaurant_182,Italian,708.0155393053017,2026-03-28,30,Delayed
+719,User_719,delhi,Restaurant_244,Indian,379.0,2026-03-28,20,Cancelled
+960,User_960,delhi,Restaurant_233,Italian,952.0,2026-03-28,20,Delivered
+924,User_924,delhi,Restaurant_281,Indian,722.0,,36,Cancelled
+270,User_270,delhi,Restaurant_317,Fast Food,1053.0,2026-03-28,20,Cancelled
+408,User_408,delhi,Restaurant_446,Chinese,1171.0,2026-03-28,60,Delivered
+5,User_5,mumbai,Restaurant_330,Chinese,779.0,2026-03-28,42,Cancelled
+980,User_980,mumbai,Restaurant_420,Chinese,708.0155393053017,2026-03-28,77,Cancelled
+373,User_373,delhi,Restaurant_493,Fast Food,650.0,2026-03-28,45,Cancelled
+287,User_287,mumbai,Restaurant_434,Indian,941.0,2026-03-28,20,Cancelled
+305,User_305,mumbai,Restaurant_340,Italian,599.0,2026-03-28,53,Delayed
+493,User_493,delhi,Restaurant_345,Indian,708.0155393053017,2026-03-28,20,Delivered
+8,User_8,delhi,Restaurant_106,Fast Food,272.0,,32,Delivered
+173,User_173,,Restaurant_221,Chinese,708.0155393053017,2026-03-28,46,Delayed
+687,User_687,mumbai,Restaurant_408,Chinese,708.0155393053017,,20,Delayed
+381,User_381,delhi,Restaurant_113,Fast Food,770.0,2026-03-28,43,Cancelled
+257,User_257,delhi,Restaurant_427,Fast Food,708.0155393053017,2026-03-28,48,Cancelled
+116,User_116,delhi,Restaurant_472,Indian,708.0155393053017,2026-03-28,40,Delayed
+605,User_605,mumbai,Restaurant_268,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+869,User_869,delhi,Restaurant_311,Indian,1022.0,2026-03-28,68,Delayed
+597,User_597,delhi,Restaurant_374,Chinese,708.0155393053017,2026-03-28,73,Delivered
+462,User_462,mumbai,Restaurant_110,Chinese,1116.0,2026-03-28,33,Cancelled
+891,User_891,,Restaurant_177,Chinese,525.0,,23,Delivered
+577,User_577,mumbai,Restaurant_287,Italian,1037.0,2026-03-28,20,Cancelled
+541,User_541,mumbai,Restaurant_180,Indian,915.0,2026-03-28,20,Delayed
+587,User_587,delhi,Restaurant_49,Chinese,708.0155393053017,2026-03-28,59,Delayed
+578,User_578,delhi,Restaurant_373,Chinese,1119.0,2026-03-28,22,Delayed
+396,User_396,mumbai,Restaurant_340,Italian,708.0155393053017,2026-03-28,46,Delayed
+432,User_432,mumbai,Restaurant_487,Indian,818.0,2026-03-28,34,Delivered
+82,User_82,mumbai,Restaurant_464,Indian,296.0,2026-03-28,20,Delayed
+683,User_683,delhi,Restaurant_326,Chinese,932.0,2026-03-28,20,Delivered
+758,User_758,delhi,Restaurant_287,Italian,1131.0,2026-03-28,20,Cancelled
+461,User_461,delhi,Restaurant_246,Fast Food,1096.0,,24,Delayed
+513,User_513,delhi,Restaurant_493,Fast Food,355.0,2026-03-28,20,Cancelled
+807,User_807,delhi,Restaurant_163,Fast Food,905.0,2026-03-28,20,Cancelled
+164,User_164,delhi,Restaurant_18,Indian,464.0,2026-03-28,53,Delivered
+209,User_209,delhi,Restaurant_267,Chinese,347.0,,20,Delayed
+827,User_827,,Restaurant_287,Italian,1060.0,2026-03-28,44,Delivered
+178,User_178,mumbai,Restaurant_192,Indian,708.0155393053017,2026-03-28,77,Cancelled
+558,User_558,mumbai,Restaurant_17,Indian,783.0,2026-03-28,30,Delivered
+73,User_73,mumbai,Restaurant_33,Chinese,597.0,2026-03-28,39,Delivered
+761,User_761,delhi,Restaurant_496,Indian,708.0155393053017,2026-03-28,20,Cancelled
+396,User_396,mumbai,Restaurant_427,Fast Food,708.0155393053017,,21,Delayed
+314,User_314,delhi,Restaurant_312,Italian,708.0155393053017,2026-03-28,24,Delivered
+768,User_768,delhi,Restaurant_341,Italian,708.0155393053017,2026-03-28,77,Delivered
+548,User_548,mumbai,Restaurant_335,Fast Food,578.0,2026-03-28,30,Cancelled
+112,User_112,delhi,Restaurant_228,Indian,707.0,2026-03-28,72,Delayed
+913,User_913,delhi,Restaurant_7,Indian,708.0155393053017,2026-03-28,30,Delivered
+560,User_560,delhi,Restaurant_206,Indian,708.0155393053017,2026-03-28,64,Cancelled
+931,User_931,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,65,Delayed
+504,User_504,delhi,Restaurant_449,Indian,456.0,2026-03-28,36,Cancelled
+342,User_342,mumbai,Restaurant_170,Fast Food,876.0,2026-03-28,20,Delivered
+739,User_739,delhi,Restaurant_452,Chinese,913.0,2026-03-28,53,Cancelled
+122,User_122,,Restaurant_6,Chinese,708.0155393053017,2026-03-28,58,Cancelled
+722,User_722,delhi,Restaurant_417,Chinese,351.0,2026-03-28,20,Delivered
+20,User_20,,Restaurant_484,Fast Food,708.0155393053017,2026-03-28,59,Delayed
+647,User_647,mumbai,Restaurant_201,Indian,708.0155393053017,,68,Delivered
+71,User_71,delhi,Restaurant_15,Chinese,708.0155393053017,2026-03-28,30,Cancelled
+957,User_957,mumbai,Restaurant_170,Fast Food,708.0155393053017,2026-03-28,27,Cancelled
+469,User_469,delhi,Restaurant_107,Chinese,901.0,2026-03-28,43,Cancelled
+567,User_567,delhi,Restaurant_310,Fast Food,454.0,2026-03-28,20,Cancelled
+682,User_682,delhi,Restaurant_19,Italian,1013.0,2026-03-28,20,Delivered
+748,User_748,delhi,Restaurant_151,Fast Food,708.0155393053017,2026-03-28,30,Delayed
+369,User_369,delhi,Restaurant_239,Italian,708.0155393053017,2026-03-28,20,Delayed
+6,User_6,delhi,Restaurant_342,Fast Food,990.0,2026-03-28,56,Cancelled
+734,User_734,delhi,Restaurant_413,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+870,User_870,delhi,Restaurant_34,Chinese,466.0,2026-03-28,20,Delivered
+246,User_246,delhi,Restaurant_292,Italian,708.0155393053017,2026-03-28,49,Delayed
+997,User_997,mumbai,Restaurant_227,Indian,205.0,2026-03-28,30,Cancelled
+212,User_212,delhi,Restaurant_88,Fast Food,1102.0,2026-03-28,43,Delivered
+894,User_894,mumbai,Restaurant_4,Indian,708.0155393053017,2026-03-28,56,Delivered
+423,User_423,delhi,Restaurant_444,Fast Food,708.0155393053017,2026-03-28,75,Cancelled
+495,User_495,mumbai,Restaurant_127,Chinese,708.0155393053017,2026-03-28,72,Delivered
+418,User_418,mumbai,Restaurant_468,Chinese,430.0,2026-03-28,20,Delivered
+357,User_357,delhi,Restaurant_91,Italian,599.0,2026-03-28,20,Delayed
+524,User_524,delhi,Restaurant_213,Fast Food,388.0,2026-03-28,20,Cancelled
+198,User_198,mumbai,Restaurant_438,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+751,User_751,delhi,Restaurant_465,Fast Food,721.0,2026-03-28,62,Cancelled
+387,User_387,delhi,Restaurant_159,Italian,759.0,2026-03-28,38,Delivered
+954,User_954,delhi,Restaurant_204,Indian,809.0,2026-03-28,20,Delivered
+616,User_616,mumbai,Restaurant_330,Chinese,516.0,2026-03-28,20,Delivered
+295,User_295,delhi,Restaurant_475,Chinese,484.0,2026-03-28,52,Delivered
+574,User_574,delhi,Restaurant_344,Fast Food,327.0,2026-03-28,38,Delivered
+396,User_396,mumbai,Restaurant_427,Fast Food,708.0155393053017,,25,Cancelled
+699,User_699,delhi,Restaurant_20,Italian,1192.0,2026-03-28,48,Delayed
+211,User_211,delhi,Restaurant_271,Indian,678.0,,56,Delayed
+341,User_341,delhi,Restaurant_27,Chinese,1186.0,2026-03-28,57,Cancelled
+541,User_541,mumbai,Restaurant_180,Indian,915.0,2026-03-28,69,Delayed
+409,User_409,mumbai,Restaurant_281,Indian,616.0,2026-03-28,79,Delayed
+180,User_180,,Restaurant_396,Fast Food,752.0,2026-03-28,49,Cancelled
+360,User_360,delhi,Restaurant_210,Indian,708.0155393053017,,36,Delivered
+414,User_414,delhi,Restaurant_298,Indian,317.0,2026-03-28,58,Cancelled
+740,User_740,mumbai,Restaurant_488,Fast Food,971.0,2026-03-28,20,Delivered
+486,User_486,mumbai,Restaurant_488,Fast Food,753.0,2026-03-28,20,Delivered
+850,User_850,delhi,Restaurant_190,Italian,252.0,2026-03-28,20,Delayed
+874,User_874,delhi,Restaurant_227,Indian,708.0155393053017,2026-03-28,20,Cancelled
+777,User_777,mumbai,Restaurant_53,Italian,445.0,2026-03-28,28,Cancelled
+827,User_827,,Restaurant_287,Italian,1060.0,2026-03-28,20,Cancelled
+356,User_356,mumbai,Restaurant_26,Chinese,1069.0,2026-03-28,20,Delayed
+432,User_432,mumbai,Restaurant_358,Indian,235.0,2026-03-28,70,Cancelled
+89,User_89,delhi,Restaurant_1,Chinese,764.0,2026-03-28,44,Delayed
+779,User_779,mumbai,Restaurant_125,Chinese,708.0155393053017,2026-03-28,46,Delayed
+870,User_870,delhi,Restaurant_382,Indian,708.0155393053017,2026-03-28,47,Cancelled
+598,User_598,delhi,Restaurant_113,Fast Food,880.0,2026-03-28,25,Delayed
+707,User_707,mumbai,Restaurant_10,Italian,708.0155393053017,2026-03-28,66,Delivered
+969,User_969,delhi,Restaurant_199,Chinese,708.0155393053017,,63,Delayed
+889,User_889,mumbai,Restaurant_479,Indian,441.0,2026-03-28,64,Cancelled
+642,User_642,delhi,Restaurant_35,Indian,913.0,2026-03-28,20,Cancelled
+802,User_802,delhi,Restaurant_56,Italian,708.0155393053017,2026-03-28,59,Delayed
+285,User_285,delhi,Restaurant_70,Fast Food,364.0,2026-03-28,64,Cancelled
+146,User_146,delhi,Restaurant_259,Fast Food,708.0155393053017,2026-03-28,24,Delayed
+721,User_721,delhi,Restaurant_135,Chinese,215.0,2026-03-28,20,Delivered
+36,User_36,delhi,Restaurant_432,Fast Food,283.0,2026-03-28,38,Cancelled
+444,User_444,delhi,Restaurant_153,Chinese,708.0155393053017,2026-03-28,37,Delayed
+486,User_486,mumbai,Restaurant_139,Fast Food,708.0155393053017,2026-03-28,60,Cancelled
+188,User_188,delhi,Restaurant_194,Chinese,604.0,2026-03-28,48,Delivered
+682,User_682,delhi,Restaurant_187,Fast Food,918.0,2026-03-28,45,Cancelled
+681,User_681,delhi,Restaurant_149,Chinese,661.0,2026-03-28,37,Delayed
+455,User_455,,Restaurant_68,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+764,User_764,mumbai,Restaurant_486,Indian,806.0,2026-03-28,39,Delayed
+424,User_424,delhi,Restaurant_351,Fast Food,504.0,2026-03-28,20,Cancelled
+700,User_700,delhi,Restaurant_353,Indian,708.0155393053017,2026-03-28,21,Delayed
+749,User_749,mumbai,Restaurant_16,Fast Food,708.0155393053017,2026-03-28,54,Delivered
+181,User_181,delhi,Restaurant_436,Chinese,221.0,2026-03-28,20,Cancelled
+683,User_683,delhi,Restaurant_369,Indian,708.0155393053017,2026-03-28,20,Delivered
+922,User_922,delhi,Restaurant_433,Fast Food,1125.0,2026-03-28,38,Cancelled
+152,User_152,delhi,Restaurant_61,Italian,232.0,2026-03-28,26,Cancelled
+605,User_605,mumbai,Restaurant_453,Italian,708.0155393053017,2026-03-28,20,Cancelled
+370,User_370,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+842,User_842,mumbai,Restaurant_434,Indian,708.0155393053017,2026-03-28,22,Delayed
+998,User_998,delhi,Restaurant_424,Fast Food,708.0155393053017,2026-03-28,29,Cancelled
+326,User_326,delhi,Restaurant_240,Indian,708.0155393053017,2026-03-28,20,Delivered
+990,User_990,delhi,Restaurant_280,Chinese,1189.0,2026-03-28,48,Delayed
+439,User_439,delhi,Restaurant_483,Chinese,632.0,2026-03-28,53,Cancelled
+765,User_765,delhi,Restaurant_494,Italian,551.0,2026-03-28,33,Delivered
+773,User_773,delhi,Restaurant_281,Indian,281.0,2026-03-28,56,Delayed
+391,User_391,mumbai,Restaurant_224,Indian,1081.0,,43,Delivered
+967,User_967,,Restaurant_95,Indian,708.0155393053017,,72,Cancelled
+430,User_430,delhi,Restaurant_211,Italian,1196.0,2026-03-28,52,Delivered
+305,User_305,mumbai,Restaurant_340,Italian,599.0,2026-03-28,20,Cancelled
+111,User_111,mumbai,Restaurant_423,Indian,708.0155393053017,2026-03-28,34,Cancelled
+427,User_427,delhi,Restaurant_7,Indian,708.0155393053017,2026-03-28,74,Delayed
+580,User_580,delhi,Restaurant_41,Chinese,654.0,2026-03-28,40,Delivered
+974,User_974,delhi,Restaurant_361,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+688,User_688,delhi,Restaurant_446,Chinese,516.0,2026-03-28,36,Delivered
+563,User_563,delhi,Restaurant_365,Italian,708.0155393053017,2026-03-28,55,Delayed
+187,User_187,,Restaurant_298,Indian,1081.0,2026-03-28,43,Cancelled
+800,User_800,delhi,Restaurant_33,Chinese,1040.0,2026-03-28,20,Cancelled
+396,User_396,mumbai,Restaurant_340,Italian,708.0155393053017,2026-03-28,55,Cancelled
+468,User_468,delhi,Restaurant_450,Italian,349.0,,20,Cancelled
+498,User_498,mumbai,Restaurant_107,Chinese,531.0,2026-03-28,20,Delivered
+606,User_606,,Restaurant_91,Italian,1067.0,,46,Cancelled
+523,User_523,mumbai,Restaurant_98,Italian,708.0155393053017,2026-03-28,20,Delivered
+150,User_150,delhi,Restaurant_259,Fast Food,1001.0,2026-03-28,27,Delivered
+177,User_177,delhi,Restaurant_56,Italian,884.0,,59,Cancelled
+449,User_449,mumbai,Restaurant_247,Indian,708.0155393053017,2026-03-28,28,Cancelled
+316,User_316,,Restaurant_393,Italian,599.0,2026-03-28,20,Cancelled
+674,User_674,mumbai,Restaurant_287,Italian,1159.0,2026-03-28,20,Cancelled
+282,User_282,delhi,Restaurant_399,Italian,708.0155393053017,2026-03-28,36,Cancelled
+486,User_486,mumbai,Restaurant_488,Fast Food,753.0,2026-03-28,37,Delivered
+602,User_602,mumbai,Restaurant_352,Chinese,708.0155393053017,2026-03-28,53,Delivered
+159,User_159,delhi,Restaurant_387,Indian,708.0155393053017,2026-03-28,20,Delivered
+198,User_198,mumbai,Restaurant_140,Indian,656.0,2026-03-28,25,Delivered
+64,User_64,delhi,Restaurant_237,Italian,892.0,2026-03-28,20,Delivered
+579,User_579,delhi,Restaurant_34,Chinese,708.0155393053017,2026-03-28,20,Delivered
+277,User_277,delhi,Restaurant_20,Italian,708.0155393053017,2026-03-28,57,Delivered
+929,User_929,delhi,Restaurant_429,Italian,708.0155393053017,2026-03-28,27,Delayed
+260,User_260,delhi,Restaurant_494,Italian,708.0155393053017,2026-03-28,20,Delayed
+377,User_377,delhi,Restaurant_398,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+933,User_933,mumbai,Restaurant_238,Chinese,708.0155393053017,2026-03-28,30,Cancelled
+281,User_281,,Restaurant_149,Chinese,532.0,2026-03-28,53,Cancelled
+687,User_687,mumbai,Restaurant_467,Fast Food,708.0155393053017,2026-03-28,38,Delayed
+712,User_712,delhi,Restaurant_207,Chinese,868.0,2026-03-28,23,Delivered
+138,User_138,delhi,Restaurant_377,Fast Food,708.0155393053017,2026-03-28,24,Delayed
+906,User_906,,Restaurant_469,Indian,708.0155393053017,2026-03-28,40,Cancelled
+262,User_262,delhi,Restaurant_98,Italian,708.0155393053017,2026-03-28,20,Delayed
+28,User_28,mumbai,Restaurant_293,Italian,708.0155393053017,2026-03-28,53,Delivered
+684,User_684,delhi,Restaurant_419,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+307,User_307,delhi,Restaurant_58,Chinese,375.0,2026-03-28,43,Delayed
+817,User_817,,Restaurant_47,Italian,473.0,,45,Delivered
+665,User_665,delhi,Restaurant_423,Indian,1116.0,2026-03-28,20,Cancelled
+694,User_694,delhi,Restaurant_63,Chinese,708.0155393053017,2026-03-28,56,Delayed
+868,User_868,delhi,Restaurant_78,Fast Food,708.0155393053017,2026-03-28,50,Delayed
+192,User_192,delhi,Restaurant_8,Fast Food,1031.0,2026-03-28,46,Delivered
+98,User_98,delhi,Restaurant_328,Indian,708.0155393053017,2026-03-28,20,Cancelled
+24,User_24,delhi,Restaurant_32,Fast Food,628.0,2026-03-28,70,Delivered
+650,User_650,,Restaurant_108,Chinese,407.0,2026-03-28,20,Delivered
+958,User_958,delhi,Restaurant_227,Indian,697.0,2026-03-28,23,Delivered
+789,User_789,delhi,Restaurant_420,Chinese,708.0155393053017,2026-03-28,45,Delayed
+236,User_236,delhi,Restaurant_35,Indian,708.0155393053017,2026-03-28,27,Cancelled
+356,User_356,mumbai,Restaurant_63,Chinese,920.0,2026-03-28,28,Delivered
+759,User_759,mumbai,Restaurant_388,Chinese,1070.0,2026-03-28,59,Delayed
+505,User_505,delhi,Restaurant_112,Italian,708.0155393053017,2026-03-28,79,Delayed
+92,User_92,delhi,Restaurant_32,Fast Food,708.0155393053017,,24,Delayed
+351,User_351,,Restaurant_156,Fast Food,747.0,2026-03-28,56,Delivered
+632,User_632,delhi,Restaurant_227,Indian,328.0,2026-03-28,36,Delayed
+699,User_699,delhi,Restaurant_20,Italian,1192.0,2026-03-28,23,Delivered
+100,User_100,mumbai,Restaurant_201,Indian,329.0,2026-03-28,20,Cancelled
+685,User_685,mumbai,Restaurant_34,Chinese,708.0155393053017,2026-03-28,33,Delayed
+786,User_786,delhi,Restaurant_467,Fast Food,708.0,2026-03-28,46,Delayed
+504,User_504,delhi,Restaurant_342,Fast Food,734.0,2026-03-28,34,Delayed
+504,User_504,delhi,Restaurant_335,Fast Food,708.0155393053017,2026-03-28,54,Delivered
+480,User_480,delhi,Restaurant_95,Indian,623.0,2026-03-28,52,Delivered
+16,User_16,delhi,Restaurant_291,Fast Food,708.0155393053017,2026-03-28,46,Delayed
+370,User_370,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+282,User_282,delhi,Restaurant_115,Fast Food,708.0155393053017,2026-03-28,40,Cancelled
+118,User_118,delhi,Restaurant_407,Fast Food,708.0155393053017,2026-03-28,77,Cancelled
+146,User_146,delhi,Restaurant_259,Fast Food,708.0155393053017,2026-03-28,43,Cancelled
+377,User_377,delhi,Restaurant_411,Italian,708.0155393053017,2026-03-28,20,Cancelled
+225,User_225,delhi,Restaurant_359,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+389,User_389,delhi,Restaurant_50,Chinese,708.0155393053017,2026-03-28,70,Cancelled
+694,User_694,delhi,Restaurant_244,Indian,391.0,2026-03-28,20,Delivered
+212,User_212,delhi,Restaurant_210,Indian,1183.0,2026-03-28,20,Delivered
+188,User_188,delhi,Restaurant_194,Chinese,604.0,2026-03-28,20,Delayed
+389,User_389,delhi,Restaurant_50,Chinese,708.0155393053017,2026-03-28,72,Cancelled
+305,User_305,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,20,Delivered
+168,User_168,delhi,Restaurant_373,Chinese,708.0155393053017,2026-03-28,22,Delayed
+132,User_132,delhi,Restaurant_74,Indian,438.0,2026-03-28,49,Delayed
+310,User_310,mumbai,Restaurant_325,Italian,807.0,2026-03-28,20,Delayed
+236,User_236,delhi,Restaurant_222,Fast Food,708.0155393053017,2026-03-28,39,Delivered
+138,User_138,delhi,Restaurant_336,Fast Food,711.0,2026-03-28,20,Delivered
+825,User_825,delhi,Restaurant_293,Italian,708.0155393053017,2026-03-28,50,Cancelled
+124,User_124,mumbai,Restaurant_5,Fast Food,441.0,2026-03-28,20,Delivered
+569,User_569,delhi,Restaurant_336,Fast Food,295.0,2026-03-28,20,Delayed
+365,User_365,,Restaurant_23,Chinese,708.0155393053017,2026-03-28,34,Cancelled
+279,User_279,,Restaurant_383,Fast Food,708.0155393053017,2026-03-28,39,Delivered
+588,User_588,delhi,Restaurant_37,Fast Food,708.0155393053017,2026-03-28,79,Delayed
+277,User_277,delhi,Restaurant_23,Chinese,270.0,2026-03-28,22,Delayed
+196,User_196,mumbai,Restaurant_133,Fast Food,1012.0,2026-03-28,20,Cancelled
+164,User_164,delhi,Restaurant_172,Indian,981.0,2026-03-28,77,Cancelled
+891,User_891,,Restaurant_216,Indian,943.0,2026-03-28,20,Delayed
+764,User_764,mumbai,Restaurant_405,Indian,708.0155393053017,2026-03-28,34,Cancelled
+448,User_448,delhi,Restaurant_470,Indian,708.0155393053017,2026-03-28,44,Delivered
+377,User_377,delhi,Restaurant_343,Italian,247.0,2026-03-28,59,Cancelled
+548,User_548,mumbai,Restaurant_163,Fast Food,752.0,2026-03-28,39,Delayed
+974,User_974,delhi,Restaurant_361,Chinese,708.0155393053017,2026-03-28,68,Cancelled
+643,User_643,delhi,Restaurant_494,Italian,708.0155393053017,,36,Delivered
+767,User_767,mumbai,Restaurant_477,Indian,708.0155393053017,2026-03-28,20,Delayed
+92,User_92,delhi,Restaurant_415,Italian,747.0,2026-03-28,25,Delivered
+30,User_30,delhi,Restaurant_319,Fast Food,963.0,2026-03-28,64,Cancelled
+685,User_685,mumbai,Restaurant_297,Chinese,708.0155393053017,2026-03-28,20,Delayed
+186,User_186,delhi,Restaurant_288,Fast Food,388.0,2026-03-28,28,Delayed
+532,User_532,delhi,Restaurant_440,Fast Food,708.0155393053017,2026-03-28,44,Delayed
+341,User_341,delhi,Restaurant_446,Chinese,708.0155393053017,2026-03-28,20,Delivered
+116,User_116,delhi,Restaurant_45,Fast Food,703.0,,62,Delivered
+362,User_362,delhi,Restaurant_346,Chinese,1053.0,2026-03-28,45,Delivered
+560,User_560,delhi,Restaurant_193,Chinese,1047.0,2026-03-28,43,Cancelled
+624,User_624,delhi,Restaurant_43,Italian,326.0,2026-03-28,44,Delayed
+364,User_364,delhi,Restaurant_294,Fast Food,694.0,2026-03-28,20,Delivered
+331,User_331,mumbai,Restaurant_103,Chinese,659.0,,40,Delivered
+946,User_946,mumbai,Restaurant_44,Chinese,708.0155393053017,2026-03-28,20,Delayed
+403,User_403,delhi,Restaurant_201,Indian,1033.0,2026-03-28,20,Cancelled
+817,User_817,,Restaurant_43,Italian,708.0155393053017,2026-03-28,70,Delayed
+647,User_647,mumbai,Restaurant_96,Fast Food,1197.0,,31,Cancelled
+199,User_199,delhi,Restaurant_287,Italian,708.0155393053017,2026-03-28,57,Delivered
+537,User_537,delhi,Restaurant_454,Indian,455.0,2026-03-28,52,Cancelled
+889,User_889,mumbai,Restaurant_232,Fast Food,1108.0,2026-03-28,20,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,57,Delivered
+657,User_657,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,69,Delayed
+375,User_375,mumbai,Restaurant_244,Indian,708.0155393053017,2026-03-28,20,Delivered
+249,User_249,delhi,Restaurant_393,Italian,725.0,2026-03-28,50,Delivered
+844,User_844,delhi,Restaurant_54,Italian,449.0,,20,Delivered
+735,User_735,delhi,Restaurant_2,Fast Food,398.0,2026-03-28,20,Delayed
+20,User_20,,Restaurant_334,Chinese,708.0155393053017,2026-03-28,27,Delivered
+428,User_428,mumbai,Restaurant_140,Indian,1108.0,2026-03-28,44,Cancelled
+620,User_620,mumbai,Restaurant_430,Fast Food,844.0,2026-03-28,35,Delivered
+777,User_777,mumbai,Restaurant_323,Chinese,1149.0,2026-03-28,34,Cancelled
+833,User_833,delhi,Restaurant_61,Italian,527.0,2026-03-28,20,Delayed
+805,User_805,delhi,Restaurant_175,Chinese,708.0155393053017,2026-03-28,55,Delivered
+391,User_391,mumbai,Restaurant_225,Fast Food,708.0155393053017,,24,Delivered
+283,User_283,delhi,Restaurant_381,Chinese,708.0155393053017,2026-03-28,29,Cancelled
+334,User_334,delhi,Restaurant_394,Chinese,206.0,2026-03-28,24,Cancelled
+212,User_212,delhi,Restaurant_210,Indian,1183.0,2026-03-28,38,Cancelled
+381,User_381,delhi,Restaurant_416,Fast Food,686.0,,52,Cancelled
+594,User_594,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,75,Delivered
+891,User_891,,Restaurant_177,Chinese,525.0,,38,Delivered
+682,User_682,delhi,Restaurant_19,Italian,1013.0,2026-03-28,22,Delivered
+221,User_221,delhi,Restaurant_448,Indian,934.0,2026-03-28,42,Cancelled
+657,User_657,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,78,Delayed
+682,User_682,delhi,Restaurant_456,Italian,1049.0,2026-03-28,34,Delivered
+442,User_442,delhi,Restaurant_120,Fast Food,708.0155393053017,2026-03-28,27,Delivered
+811,User_811,delhi,Restaurant_234,Chinese,614.0,2026-03-28,33,Cancelled
+903,User_903,mumbai,Restaurant_158,Indian,346.0,2026-03-28,70,Delayed
+442,User_442,delhi,Restaurant_293,Italian,1062.0,2026-03-28,49,Delivered
+507,User_507,mumbai,Restaurant_16,Fast Food,692.0,2026-03-28,20,Delivered
+480,User_480,delhi,Restaurant_163,Fast Food,708.0155393053017,2026-03-28,39,Cancelled
+438,User_438,delhi,Restaurant_286,Chinese,897.0,2026-03-28,48,Delivered
+39,User_39,delhi,Restaurant_94,Fast Food,1050.0,2026-03-28,20,Cancelled
+837,User_837,delhi,Restaurant_48,Indian,708.0155393053017,2026-03-28,53,Delayed
+523,User_523,mumbai,Restaurant_272,Fast Food,708.0155393053017,2026-03-28,70,Delivered
+787,User_787,delhi,Restaurant_33,Chinese,708.0155393053017,2026-03-28,67,Cancelled
+82,User_82,mumbai,Restaurant_99,Fast Food,708.0155393053017,2026-03-28,40,Delivered
+221,User_221,delhi,Restaurant_496,Indian,708.0155393053017,2026-03-28,32,Delayed
+562,User_562,mumbai,Restaurant_319,Fast Food,708.0155393053017,2026-03-28,23,Delayed
+550,User_550,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,25,Delivered
+788,User_788,delhi,Restaurant_153,Chinese,708.0155393053017,2026-03-28,78,Cancelled
+90,User_90,,Restaurant_219,Fast Food,1032.0,2026-03-28,26,Delivered
+105,User_105,mumbai,Restaurant_273,Fast Food,708.0155393053017,2026-03-28,29,Delivered
+680,User_680,delhi,Restaurant_89,Italian,708.0155393053017,2026-03-28,40,Delivered
+770,User_770,mumbai,Restaurant_363,Italian,708.0155393053017,2026-03-28,31,Cancelled
+285,User_285,delhi,Restaurant_349,Italian,708.0155393053017,2026-03-28,46,Cancelled
+74,User_74,delhi,Restaurant_487,Indian,824.0,2026-03-28,55,Delivered
+421,User_421,mumbai,Restaurant_44,Chinese,816.0,2026-03-28,30,Delivered
+881,User_881,delhi,Restaurant_26,Chinese,255.0,2026-03-28,20,Delayed
+111,User_111,mumbai,Restaurant_201,Indian,1083.0,2026-03-28,79,Delayed
+372,User_372,delhi,Restaurant_103,Chinese,708.0155393053017,2026-03-28,74,Delayed
+103,User_103,delhi,Restaurant_395,Italian,290.0,2026-03-28,67,Cancelled
+187,User_187,,Restaurant_353,Indian,242.0,2026-03-28,45,Cancelled
+203,User_203,mumbai,Restaurant_13,Chinese,708.0155393053017,2026-03-28,20,Delivered
+268,User_268,delhi,Restaurant_82,Italian,866.0,,39,Cancelled
+407,User_407,delhi,Restaurant_320,Fast Food,945.0,2026-03-28,20,Delayed
+34,User_34,delhi,Restaurant_14,Chinese,708.0155393053017,,20,Cancelled
+209,User_209,delhi,Restaurant_267,Chinese,347.0,,24,Cancelled
+699,User_699,delhi,Restaurant_312,Italian,708.0155393053017,,20,Delivered
+558,User_558,mumbai,Restaurant_17,Indian,783.0,2026-03-28,47,Delivered
+621,User_621,delhi,Restaurant_45,Fast Food,432.0,2026-03-28,24,Cancelled
+392,User_392,mumbai,Restaurant_79,Chinese,708.0155393053017,2026-03-28,41,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,58,Cancelled
+365,User_365,,Restaurant_337,Indian,255.0,2026-03-28,22,Delayed
+834,User_834,,Restaurant_408,Chinese,992.0,2026-03-28,20,Delivered
+411,User_411,delhi,Restaurant_81,Italian,708.0155393053017,2026-03-28,54,Cancelled
+994,User_994,delhi,Restaurant_148,Fast Food,204.0,2026-03-28,28,Cancelled
+414,User_414,delhi,Restaurant_84,Fast Food,328.0,2026-03-28,45,Cancelled
+377,User_377,delhi,Restaurant_431,Indian,914.0,2026-03-28,44,Delivered
+130,User_130,mumbai,Restaurant_192,Indian,209.0,2026-03-28,44,Cancelled
+558,User_558,mumbai,Restaurant_453,Italian,625.0,2026-03-28,73,Cancelled
+701,User_701,,Restaurant_58,Chinese,708.0155393053017,2026-03-28,57,Cancelled
+340,User_340,,Restaurant_19,Italian,708.0155393053017,2026-03-28,47,Delayed
+974,User_974,delhi,Restaurant_44,Chinese,1115.0,2026-03-28,20,Delivered
+520,User_520,delhi,Restaurant_88,Fast Food,1054.0,2026-03-28,52,Delivered
+663,User_663,delhi,Restaurant_340,Italian,708.0,2026-03-28,20,Delayed
+939,User_939,delhi,Restaurant_32,Fast Food,708.0155393053017,2026-03-28,30,Delayed
+255,User_255,delhi,Restaurant_162,Fast Food,1182.0,2026-03-28,20,Cancelled
+404,User_404,delhi,Restaurant_449,Indian,913.0,2026-03-28,20,Delayed
+398,User_398,,Restaurant_364,Chinese,443.0,2026-03-28,26,Delayed
+844,User_844,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,35,Cancelled
+194,User_194,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,59,Delayed
+19,User_19,delhi,Restaurant_386,Indian,1049.0,2026-03-28,55,Delayed
+661,User_661,delhi,Restaurant_52,Italian,708.0155393053017,2026-03-28,44,Cancelled
+240,User_240,delhi,Restaurant_188,Indian,825.0,2026-03-28,20,Delayed
+493,User_493,delhi,Restaurant_359,Fast Food,708.0155393053017,2026-03-28,77,Delayed
+711,User_711,mumbai,Restaurant_285,Fast Food,1004.0,2026-03-28,41,Delivered
+624,User_624,delhi,Restaurant_320,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+276,User_276,delhi,Restaurant_18,Indian,708.0155393053017,2026-03-28,63,Delayed
+657,User_657,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,24,Delayed
+837,User_837,delhi,Restaurant_48,Indian,708.0155393053017,2026-03-28,67,Cancelled
+656,User_656,delhi,Restaurant_444,Fast Food,723.0,2026-03-28,20,Cancelled
+881,User_881,delhi,Restaurant_420,Chinese,708.0155393053017,2026-03-28,20,Delayed
+81,User_81,delhi,Restaurant_76,Chinese,708.0155393053017,2026-03-28,46,Delivered
+923,User_923,delhi,Restaurant_458,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+461,User_461,delhi,Restaurant_246,Fast Food,1096.0,,47,Delayed
+611,User_611,mumbai,Restaurant_270,Indian,432.0,2026-03-28,20,Delayed
+904,User_904,mumbai,Restaurant_491,Fast Food,722.0,2026-03-28,56,Delivered
+44,User_44,delhi,Restaurant_441,Chinese,788.0,2026-03-28,20,Delayed
+201,User_201,delhi,Restaurant_262,Chinese,740.0,,62,Cancelled
+197,User_197,delhi,Restaurant_98,Italian,800.0,2026-03-28,24,Delayed
+146,User_146,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,36,Cancelled
+960,User_960,delhi,Restaurant_233,Italian,952.0,2026-03-28,31,Cancelled
+597,User_597,delhi,Restaurant_330,Chinese,708.0155393053017,2026-03-28,65,Delivered
+236,User_236,delhi,Restaurant_35,Indian,708.0155393053017,2026-03-28,52,Cancelled
+697,User_697,mumbai,Restaurant_160,Indian,708.0155393053017,2026-03-28,20,Delayed
+123,User_123,delhi,Restaurant_281,Indian,708.0155393053017,2026-03-28,47,Delayed
+384,User_384,delhi,Restaurant_492,Italian,708.0155393053017,2026-03-28,20,Delayed
+596,User_596,delhi,Restaurant_38,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+442,User_442,delhi,Restaurant_293,Italian,1062.0,2026-03-28,64,Cancelled
+536,User_536,delhi,Restaurant_452,Chinese,814.0,2026-03-28,43,Cancelled
+424,User_424,delhi,Restaurant_497,Fast Food,815.0,2026-03-28,25,Cancelled
+730,User_730,mumbai,Restaurant_365,Italian,708.0155393053017,2026-03-28,64,Cancelled
+653,User_653,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,20,Cancelled
+493,User_493,delhi,Restaurant_345,Indian,708.0155393053017,2026-03-28,68,Delivered
+868,User_868,delhi,Restaurant_78,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+692,User_692,delhi,Restaurant_92,Chinese,535.0,2026-03-28,20,Cancelled
+165,User_165,delhi,Restaurant_233,Italian,224.0,2026-03-28,31,Delivered
+529,User_529,delhi,Restaurant_192,Indian,1191.0,2026-03-28,70,Delayed
+869,User_869,delhi,Restaurant_311,Indian,1022.0,2026-03-28,41,Delivered
+265,User_265,delhi,Restaurant_318,Italian,1007.0,2026-03-28,62,Delayed
+676,User_676,delhi,Restaurant_448,Indian,693.0,2026-03-28,45,Delayed
+122,User_122,,Restaurant_6,Chinese,708.0155393053017,2026-03-28,20,Delivered
+953,User_953,delhi,Restaurant_323,Chinese,313.0,2026-03-28,52,Cancelled
+673,User_673,delhi,Restaurant_441,Chinese,1121.0,2026-03-28,38,Cancelled
+51,User_51,delhi,Restaurant_250,Indian,708.0155393053017,2026-03-28,20,Delivered
+483,User_483,delhi,Restaurant_202,Chinese,708.0155393053017,2026-03-28,43,Cancelled
+283,User_283,delhi,Restaurant_418,Italian,1016.0,2026-03-28,47,Cancelled
+516,User_516,delhi,Restaurant_426,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+66,User_66,,Restaurant_242,Chinese,708.0155393053017,2026-03-28,28,Cancelled
+865,User_865,mumbai,Restaurant_301,Fast Food,708.0155393053017,2026-03-28,62,Delivered
+412,User_412,,Restaurant_308,Fast Food,708.0155393053017,2026-03-28,39,Cancelled
+92,User_92,delhi,Restaurant_32,Fast Food,708.0155393053017,,39,Delayed
+560,User_560,delhi,Restaurant_375,Chinese,708.0155393053017,,20,Cancelled
+306,User_306,delhi,Restaurant_130,Chinese,825.0,2026-03-28,37,Cancelled
+260,User_260,delhi,Restaurant_494,Italian,708.0155393053017,2026-03-28,58,Delayed
+344,User_344,delhi,Restaurant_490,Fast Food,716.0,2026-03-28,25,Delayed
+326,User_326,delhi,Restaurant_240,Indian,708.0155393053017,2026-03-28,20,Delayed
+31,User_31,delhi,Restaurant_431,Indian,1139.0,2026-03-28,66,Delivered
+314,User_314,delhi,Restaurant_312,Italian,708.0155393053017,2026-03-28,20,Delayed
+297,User_297,delhi,Restaurant_435,Fast Food,708.0155393053017,2026-03-28,47,Cancelled
+12,User_12,delhi,Restaurant_104,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+51,User_51,delhi,Restaurant_250,Indian,708.0155393053017,2026-03-28,20,Delivered
+903,User_903,mumbai,Restaurant_278,Fast Food,708.0155393053017,,31,Delivered
+682,User_682,delhi,Restaurant_187,Fast Food,918.0,2026-03-28,68,Delayed
+332,User_332,delhi,Restaurant_246,Fast Food,915.0,2026-03-28,22,Delayed
+752,User_752,mumbai,Restaurant_203,Fast Food,907.0,2026-03-28,58,Delayed
+500,User_500,delhi,Restaurant_436,Chinese,708.0155393053017,2026-03-28,56,Delivered
+802,User_802,delhi,Restaurant_177,Chinese,1109.0,2026-03-28,41,Delivered
+810,User_810,delhi,Restaurant_316,Fast Food,394.0,2026-03-28,46,Delayed
+529,User_529,delhi,Restaurant_53,Italian,708.0155393053017,2026-03-28,63,Delayed
+504,User_504,delhi,Restaurant_335,Fast Food,708.0155393053017,2026-03-28,59,Cancelled
+40,User_40,,Restaurant_330,Chinese,708.0155393053017,2026-03-28,62,Delayed
+603,User_603,mumbai,Restaurant_409,Italian,523.0,2026-03-28,24,Delivered
+15,User_15,delhi,Restaurant_422,Indian,708.0155393053017,2026-03-28,20,Cancelled
+729,User_729,delhi,Restaurant_38,Fast Food,980.0,2026-03-28,36,Delivered
+533,User_533,mumbai,Restaurant_475,Chinese,708.0155393053017,2026-03-28,24,Delivered
+133,User_133,delhi,Restaurant_225,Fast Food,713.0,2026-03-28,20,Delayed
+792,User_792,delhi,Restaurant_11,Fast Food,773.0,2026-03-28,20,Delivered
+61,User_61,delhi,Restaurant_491,Fast Food,708.0155393053017,2026-03-28,67,Delayed
+692,User_692,delhi,Restaurant_92,Chinese,535.0,2026-03-28,73,Delayed
+295,User_295,delhi,Restaurant_97,Fast Food,294.0,,20,Delivered
+973,User_973,mumbai,Restaurant_250,Indian,708.0155393053017,2026-03-28,23,Cancelled
+5,User_5,mumbai,Restaurant_168,Chinese,708.0155393053017,2026-03-28,44,Cancelled
+825,User_825,delhi,Restaurant_69,Chinese,708.0155393053017,2026-03-28,26,Delayed
+683,User_683,delhi,Restaurant_444,Fast Food,708.0155393053017,2026-03-28,23,Cancelled
+88,User_88,delhi,Restaurant_324,Italian,851.0,2026-03-28,48,Delivered
+383,User_383,mumbai,Restaurant_220,Italian,903.0,,59,Delayed
+567,User_567,delhi,Restaurant_257,Indian,695.0,2026-03-28,55,Delayed
+239,User_239,delhi,Restaurant_55,Fast Food,846.0,2026-03-28,41,Delayed
+792,User_792,delhi,Restaurant_306,Indian,708.0155393053017,2026-03-28,47,Delayed
+610,User_610,mumbai,Restaurant_372,Indian,1098.0,2026-03-28,63,Delayed
+408,User_408,delhi,Restaurant_220,Italian,708.0155393053017,2026-03-28,29,Delayed
+225,User_225,delhi,Restaurant_129,Fast Food,1160.0,2026-03-28,55,Cancelled
+838,User_838,mumbai,Restaurant_190,Italian,708.0155393053017,2026-03-28,20,Delayed
+654,User_654,delhi,Restaurant_87,Chinese,708.0155393053017,2026-03-28,20,Delivered
+956,User_956,mumbai,Restaurant_242,Chinese,638.0,2026-03-28,32,Cancelled
+566,User_566,delhi,Restaurant_188,Indian,893.0,2026-03-28,20,Delivered
+435,User_435,mumbai,Restaurant_173,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+392,User_392,mumbai,Restaurant_326,Chinese,794.0,,33,Delivered
+395,User_395,delhi,Restaurant_159,Italian,708.0155393053017,2026-03-28,54,Delivered
+899,User_899,mumbai,Restaurant_233,Italian,293.0,2026-03-28,20,Delayed
+697,User_697,mumbai,Restaurant_191,Indian,517.0,2026-03-28,20,Delivered
+678,User_678,delhi,Restaurant_51,Chinese,580.0,2026-03-28,20,Delayed
+6,User_6,delhi,Restaurant_173,Fast Food,956.0,2026-03-28,49,Delivered
+789,User_789,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+844,User_844,delhi,Restaurant_158,Indian,1067.0,,20,Cancelled
+579,User_579,delhi,Restaurant_34,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+960,User_960,delhi,Restaurant_311,Indian,664.0,2026-03-28,27,Delivered
+5,User_5,mumbai,Restaurant_367,Chinese,708.0155393053017,2026-03-28,20,Delayed
+620,User_620,mumbai,Restaurant_188,Indian,744.0,,32,Delivered
+903,User_903,mumbai,Restaurant_158,Indian,346.0,2026-03-28,72,Delivered
+145,User_145,delhi,Restaurant_466,Chinese,491.0,2026-03-28,20,Delayed
+6,User_6,delhi,Restaurant_173,Fast Food,956.0,2026-03-28,28,Cancelled
+903,User_903,mumbai,Restaurant_281,Indian,291.0,,47,Cancelled
+437,User_437,delhi,Restaurant_476,Indian,327.0,2026-03-28,33,Delivered
+159,User_159,delhi,Restaurant_98,Italian,708.0155393053017,2026-03-28,35,Delivered
+808,User_808,delhi,Restaurant_351,Fast Food,708.0155393053017,,26,Delivered
+293,User_293,,Restaurant_384,Fast Food,717.0,2026-03-28,49,Cancelled
+789,User_789,delhi,Restaurant_420,Chinese,708.0155393053017,2026-03-28,26,Cancelled
+955,User_955,delhi,Restaurant_384,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+716,User_716,mumbai,Restaurant_113,Fast Food,708.0155393053017,2026-03-28,70,Delayed
+777,User_777,mumbai,Restaurant_254,Indian,1142.0,2026-03-28,24,Delayed
+598,User_598,delhi,Restaurant_113,Fast Food,880.0,2026-03-28,20,Delivered
+378,User_378,mumbai,Restaurant_53,Italian,708.0155393053017,2026-03-28,37,Cancelled
+692,User_692,delhi,Restaurant_448,Indian,708.0155393053017,2026-03-28,53,Delayed
+96,User_96,delhi,Restaurant_137,Chinese,655.0,,20,Delivered
+716,User_716,mumbai,Restaurant_113,Fast Food,708.0155393053017,2026-03-28,36,Delivered
+358,User_358,delhi,Restaurant_366,Fast Food,1106.0,2026-03-28,74,Delivered
+262,User_262,delhi,Restaurant_98,Italian,708.0155393053017,2026-03-28,21,Delayed
+762,User_762,delhi,Restaurant_429,Italian,708.0155393053017,2026-03-28,29,Delayed
+876,User_876,delhi,Restaurant_371,Italian,708.0155393053017,,35,Delivered
+718,User_718,delhi,Restaurant_374,Chinese,1063.0,2026-03-28,76,Delayed
+770,User_770,mumbai,Restaurant_181,Chinese,855.0,2026-03-28,28,Delayed
+709,User_709,mumbai,Restaurant_326,Chinese,708.0155393053017,2026-03-28,26,Delayed
+685,User_685,mumbai,Restaurant_112,Italian,708.0155393053017,,20,Delayed
+295,User_295,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,20,Delayed
+198,User_198,mumbai,Restaurant_363,Italian,1005.0,,20,Delayed
+957,User_957,mumbai,Restaurant_170,Fast Food,708.0155393053017,2026-03-28,39,Delivered
+677,User_677,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,35,Delayed
+462,User_462,mumbai,Restaurant_95,Indian,524.0,2026-03-28,46,Delayed
+381,User_381,delhi,Restaurant_113,Fast Food,770.0,2026-03-28,53,Cancelled
+673,User_673,delhi,Restaurant_441,Chinese,1121.0,2026-03-28,46,Delivered
+153,User_153,delhi,Restaurant_467,Fast Food,808.0,2026-03-28,22,Cancelled
+817,User_817,,Restaurant_43,Italian,708.0155393053017,2026-03-28,79,Delayed
+874,User_874,delhi,Restaurant_178,Italian,708.0155393053017,2026-03-28,20,Cancelled
+406,User_406,delhi,Restaurant_441,Chinese,1001.0,2026-03-28,33,Delivered
+980,User_980,mumbai,Restaurant_82,Italian,1011.0,2026-03-28,25,Delivered
+372,User_372,delhi,Restaurant_103,Chinese,708.0155393053017,2026-03-28,20,Delivered
+245,User_245,delhi,Restaurant_433,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+5,User_5,mumbai,Restaurant_4,Indian,708.0155393053017,,59,Delivered
+806,User_806,,Restaurant_17,Indian,815.0,2026-03-28,20,Delivered
+553,User_553,mumbai,Restaurant_469,Indian,1077.0,,30,Delayed
+521,User_521,delhi,Restaurant_490,Fast Food,708.0155393053017,2026-03-28,74,Delayed
+520,User_520,delhi,Restaurant_88,Fast Food,1054.0,2026-03-28,23,Delivered
+688,User_688,delhi,Restaurant_446,Chinese,516.0,2026-03-28,52,Delayed
+183,User_183,delhi,Restaurant_307,Chinese,799.0,2026-03-28,20,Cancelled
+421,User_421,mumbai,Restaurant_376,Indian,497.0,2026-03-28,54,Cancelled
+931,User_931,delhi,Restaurant_114,Italian,921.0,2026-03-28,41,Delayed
+420,User_420,delhi,Restaurant_490,Fast Food,306.0,2026-03-28,40,Delivered
+641,User_641,delhi,Restaurant_168,Chinese,708.0155393053017,2026-03-28,25,Delayed
+304,User_304,delhi,Restaurant_80,Indian,708.0155393053017,2026-03-28,47,Cancelled
+413,User_413,mumbai,Restaurant_59,Fast Food,990.0,2026-03-28,46,Delivered
+805,User_805,delhi,Restaurant_253,Fast Food,570.0,2026-03-28,29,Delayed
+677,User_677,delhi,Restaurant_394,Chinese,708.0155393053017,2026-03-28,20,Delayed
+5,User_5,mumbai,Restaurant_278,Fast Food,411.0,2026-03-28,20,Delivered
+677,User_677,delhi,Restaurant_394,Chinese,708.0155393053017,2026-03-28,55,Delivered
+248,User_248,delhi,Restaurant_492,Italian,708.0155393053017,2026-03-28,20,Delayed
+479,User_479,delhi,Restaurant_130,Chinese,708.0155393053017,2026-03-28,30,Delivered
+709,User_709,mumbai,Restaurant_110,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+186,User_186,delhi,Restaurant_238,Chinese,835.0,2026-03-28,48,Delivered
+391,User_391,mumbai,Restaurant_224,Indian,1081.0,,40,Delivered
+416,User_416,mumbai,Restaurant_293,Italian,708.0155393053017,2026-03-28,20,Delayed
+730,User_730,mumbai,Restaurant_359,Fast Food,347.0,2026-03-28,20,Delivered
+500,User_500,delhi,Restaurant_370,Chinese,551.0,2026-03-28,53,Delivered
+486,User_486,mumbai,Restaurant_372,Indian,886.0,2026-03-28,64,Cancelled
+521,User_521,delhi,Restaurant_490,Fast Food,708.0155393053017,2026-03-28,42,Cancelled
+738,User_738,delhi,Restaurant_333,Chinese,334.0,2026-03-28,21,Cancelled
+794,User_794,,Restaurant_58,Chinese,708.0155393053017,2026-03-28,52,Delivered
+535,User_535,delhi,Restaurant_24,Fast Food,708.0155393053017,2026-03-28,51,Cancelled
+249,User_249,delhi,Restaurant_2,Fast Food,879.0,2026-03-28,55,Cancelled
+823,User_823,mumbai,Restaurant_353,Indian,708.0155393053017,,20,Delayed
+356,User_356,mumbai,Restaurant_26,Chinese,1069.0,2026-03-28,36,Cancelled
+633,User_633,delhi,Restaurant_90,Fast Food,235.0,2026-03-28,51,Cancelled
+995,User_995,delhi,Restaurant_401,Italian,207.0,,51,Cancelled
+331,User_331,mumbai,Restaurant_103,Chinese,659.0,,27,Delivered
+555,User_555,delhi,Restaurant_177,Chinese,628.0,2026-03-28,79,Cancelled
+142,User_142,delhi,Restaurant_287,Italian,708.0155393053017,2026-03-28,20,Delivered
+903,User_903,mumbai,Restaurant_281,Indian,291.0,,26,Delayed
+737,User_737,delhi,Restaurant_465,Fast Food,1082.0,2026-03-28,36,Delivered
+669,User_669,delhi,Restaurant_7,Indian,708.0155393053017,,20,Cancelled
+997,User_997,mumbai,Restaurant_227,Indian,205.0,2026-03-28,20,Delivered
+676,User_676,delhi,Restaurant_21,Italian,708.0155393053017,2026-03-28,20,Cancelled
+432,User_432,mumbai,Restaurant_42,Chinese,933.0,2026-03-28,39,Cancelled
+577,User_577,mumbai,Restaurant_29,Chinese,361.0,2026-03-28,31,Delivered
+367,User_367,delhi,Restaurant_470,Indian,708.0155393053017,2026-03-28,37,Delivered
+633,User_633,delhi,Restaurant_90,Fast Food,235.0,2026-03-28,20,Delivered
+431,User_431,delhi,Restaurant_266,Indian,708.0155393053017,2026-03-28,52,Cancelled
+179,User_179,mumbai,Restaurant_71,Indian,708.0155393053017,2026-03-28,41,Delivered
+945,User_945,delhi,Restaurant_294,Fast Food,1152.0,2026-03-28,68,Delivered
+931,User_931,delhi,Restaurant_114,Italian,921.0,2026-03-28,53,Delayed
+807,User_807,delhi,Restaurant_163,Fast Food,905.0,2026-03-28,27,Delivered
+38,User_38,,Restaurant_107,Chinese,708.0155393053017,2026-03-28,20,Delayed
+428,User_428,mumbai,Restaurant_327,Chinese,580.0,2026-03-28,40,Delivered
+868,User_868,delhi,Restaurant_78,Fast Food,708.0155393053017,2026-03-28,78,Cancelled
+537,User_537,delhi,Restaurant_338,Italian,680.0,2026-03-28,68,Delayed
+164,User_164,delhi,Restaurant_396,Fast Food,665.0,2026-03-28,20,Delayed
+372,User_372,delhi,Restaurant_230,Italian,708.0155393053017,2026-03-28,72,Delayed
+516,User_516,delhi,Restaurant_426,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+178,User_178,mumbai,Restaurant_192,Indian,708.0155393053017,2026-03-28,36,Cancelled
+194,User_194,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+905,User_905,mumbai,Restaurant_253,Fast Food,738.0,2026-03-28,71,Delayed
+663,User_663,delhi,Restaurant_1,Chinese,708.0155393053017,,69,Delivered
+535,User_535,delhi,Restaurant_122,Italian,1184.0,2026-03-28,61,Delayed
+990,User_990,delhi,Restaurant_280,Chinese,1189.0,2026-03-28,20,Delivered
+797,User_797,delhi,Restaurant_460,Italian,883.0,2026-03-28,70,Delayed
+192,User_192,delhi,Restaurant_109,Chinese,1039.0,2026-03-28,25,Delayed
+693,User_693,delhi,Restaurant_261,Fast Food,708.0155393053017,2026-03-28,28,Delayed
+773,User_773,delhi,Restaurant_281,Indian,281.0,2026-03-28,20,Cancelled
+133,User_133,delhi,Restaurant_225,Fast Food,713.0,2026-03-28,49,Cancelled
+246,User_246,delhi,Restaurant_68,Chinese,561.0,2026-03-28,20,Delayed
+585,User_585,mumbai,Restaurant_200,Indian,1023.0,2026-03-28,20,Delivered
+76,User_76,delhi,Restaurant_103,Chinese,250.0,2026-03-28,20,Cancelled
+597,User_597,delhi,Restaurant_330,Chinese,708.0155393053017,2026-03-28,37,Delayed
+71,User_71,delhi,Restaurant_15,Chinese,708.0155393053017,2026-03-28,50,Delayed
+104,User_104,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,34,Cancelled
+364,User_364,delhi,Restaurant_344,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+641,User_641,delhi,Restaurant_159,Italian,674.0,2026-03-28,39,Delivered
+527,User_527,delhi,Restaurant_86,Fast Food,275.0,2026-03-28,61,Delivered
+719,User_719,delhi,Restaurant_247,Indian,766.0,2026-03-28,20,Delayed
+405,User_405,delhi,Restaurant_353,Indian,266.0,2026-03-28,50,Delayed
+166,User_166,mumbai,Restaurant_108,Chinese,1127.0,2026-03-28,32,Delivered
+384,User_384,delhi,Restaurant_492,Italian,708.0155393053017,2026-03-28,28,Delivered
+529,User_529,delhi,Restaurant_192,Indian,1191.0,2026-03-28,53,Delivered
+669,User_669,delhi,Restaurant_358,Indian,708.0155393053017,2026-03-28,51,Delivered
+220,User_220,,Restaurant_406,Indian,315.0,2026-03-28,47,Delivered
+478,User_478,delhi,Restaurant_313,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+501,User_501,delhi,Restaurant_339,Chinese,440.0,2026-03-28,20,Delayed
+246,User_246,delhi,Restaurant_68,Chinese,561.0,2026-03-28,66,Delivered
+279,User_279,,Restaurant_383,Fast Food,708.0155393053017,2026-03-28,61,Cancelled
+568,User_568,delhi,Restaurant_21,Italian,708.0155393053017,2026-03-28,20,Cancelled
+265,User_265,delhi,Restaurant_318,Italian,1007.0,2026-03-28,59,Delivered
+790,User_790,delhi,Restaurant_309,Chinese,708.0155393053017,2026-03-28,20,Delivered
+841,User_841,delhi,Restaurant_161,Chinese,696.0,,28,Delayed
+320,User_320,mumbai,Restaurant_477,Indian,1085.0,2026-03-28,65,Delivered
+298,User_298,mumbai,Restaurant_454,Indian,708.0155393053017,2026-03-28,40,Delayed
+711,User_711,mumbai,Restaurant_285,Fast Food,1004.0,2026-03-28,20,Delivered
+128,User_128,delhi,Restaurant_435,Fast Food,1099.0,2026-03-28,74,Cancelled
+158,User_158,delhi,Restaurant_294,Fast Food,1053.0,2026-03-28,29,Delayed
+413,User_413,mumbai,Restaurant_59,Fast Food,990.0,2026-03-28,51,Delayed
+378,User_378,mumbai,Restaurant_170,Fast Food,708.0155393053017,2026-03-28,37,Delivered
+654,User_654,delhi,Restaurant_499,Italian,708.0155393053017,,36,Delivered
+477,User_477,mumbai,Restaurant_441,Chinese,364.0,2026-03-28,48,Delayed
+72,User_72,mumbai,Restaurant_431,Indian,708.0155393053017,,62,Delayed
+259,User_259,,Restaurant_429,Italian,487.0,2026-03-28,62,Delayed
+60,User_60,mumbai,Restaurant_350,Indian,594.0,2026-03-28,59,Delivered
+424,User_424,delhi,Restaurant_258,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+163,User_163,delhi,Restaurant_186,Indian,429.0,2026-03-28,20,Delivered
+962,User_962,delhi,Restaurant_496,Indian,1147.0,,44,Delivered
+360,User_360,delhi,Restaurant_205,Indian,708.0155393053017,2026-03-28,24,Delivered
+889,User_889,mumbai,Restaurant_232,Fast Food,1108.0,2026-03-28,40,Delivered
+555,User_555,delhi,Restaurant_85,Italian,750.0,2026-03-28,36,Delayed
+467,User_467,delhi,Restaurant_365,Italian,708.0155393053017,2026-03-28,20,Cancelled
+676,User_676,delhi,Restaurant_448,Indian,693.0,2026-03-28,24,Delayed
+529,User_529,delhi,Restaurant_53,Italian,708.0155393053017,2026-03-28,24,Cancelled
+198,User_198,mumbai,Restaurant_438,Fast Food,708.0155393053017,2026-03-28,59,Cancelled
+365,User_365,,Restaurant_337,Indian,255.0,2026-03-28,32,Delayed
+366,User_366,delhi,Restaurant_303,Italian,712.0,2026-03-28,20,Cancelled
+175,User_175,delhi,Restaurant_112,Italian,374.0,2026-03-28,38,Delivered
+682,User_682,delhi,Restaurant_71,Indian,708.0155393053017,2026-03-28,32,Cancelled
+548,User_548,mumbai,Restaurant_163,Fast Food,752.0,2026-03-28,76,Delayed
+13,User_13,delhi,Restaurant_225,Fast Food,481.0,2026-03-28,55,Delivered
+822,User_822,delhi,Restaurant_90,Fast Food,409.0,2026-03-28,20,Delayed
+699,User_699,delhi,Restaurant_312,Italian,708.0155393053017,,60,Cancelled
+482,User_482,delhi,Restaurant_32,Fast Food,708.0155393053017,2026-03-28,38,Delayed
+626,User_626,mumbai,Restaurant_279,Fast Food,1029.0,2026-03-28,20,Delayed
+652,User_652,delhi,Restaurant_355,Italian,777.0,2026-03-28,65,Delayed
+602,User_602,mumbai,Restaurant_352,Chinese,708.0155393053017,2026-03-28,40,Cancelled
+19,User_19,delhi,Restaurant_386,Indian,1049.0,2026-03-28,43,Cancelled
+805,User_805,delhi,Restaurant_175,Chinese,708.0155393053017,2026-03-28,20,Delivered
+542,User_542,delhi,Restaurant_8,Fast Food,894.0,2026-03-28,43,Cancelled
+548,User_548,mumbai,Restaurant_210,Indian,675.0,2026-03-28,20,Delivered
+976,User_976,delhi,Restaurant_402,Chinese,708.0155393053017,,29,Delivered
+611,User_611,mumbai,Restaurant_41,Chinese,1122.0,2026-03-28,20,Delivered
+386,User_386,delhi,Restaurant_22,Italian,708.0155393053017,,54,Delayed
+424,User_424,delhi,Restaurant_258,Fast Food,708.0155393053017,2026-03-28,64,Delivered
+23,User_23,,Restaurant_487,Indian,860.0,2026-03-28,49,Cancelled
+300,User_300,mumbai,Restaurant_443,Indian,1142.0,2026-03-28,60,Delayed
+248,User_248,delhi,Restaurant_223,Chinese,708.0155393053017,2026-03-28,55,Delayed
+729,User_729,delhi,Restaurant_457,Chinese,207.0,2026-03-28,71,Delivered
+185,User_185,delhi,Restaurant_429,Italian,708.0155393053017,2026-03-28,47,Delayed
+641,User_641,delhi,Restaurant_168,Chinese,708.0155393053017,2026-03-28,35,Cancelled
+103,User_103,delhi,Restaurant_395,Italian,290.0,2026-03-28,52,Delivered
+451,User_451,,Restaurant_91,Italian,757.0,2026-03-28,32,Delayed
+603,User_603,mumbai,Restaurant_409,Italian,523.0,2026-03-28,20,Delivered
+739,User_739,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+657,User_657,mumbai,Restaurant_131,Italian,527.0,2026-03-28,68,Delivered
+415,User_415,delhi,Restaurant_495,Indian,708.0155393053017,2026-03-28,41,Cancelled
+566,User_566,delhi,Restaurant_391,Chinese,392.0,2026-03-28,45,Delayed
+893,User_893,mumbai,Restaurant_401,Italian,708.0155393053017,2026-03-28,30,Delayed
+717,User_717,delhi,Restaurant_452,Chinese,708.0155393053017,2026-03-28,76,Delivered
+52,User_52,delhi,Restaurant_236,Chinese,708.0155393053017,2026-03-28,20,Delivered
+260,User_260,delhi,Restaurant_212,Chinese,708.0155393053017,2026-03-28,26,Cancelled
+298,User_298,mumbai,Restaurant_447,Indian,591.0,2026-03-28,43,Delayed
+583,User_583,delhi,Restaurant_119,Fast Food,835.0,2026-03-28,23,Delivered
+581,User_581,delhi,Restaurant_443,Indian,708.0155393053017,2026-03-28,36,Delivered
+848,User_848,mumbai,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,36,Cancelled
+46,User_46,delhi,Restaurant_53,Italian,708.0155393053017,2026-03-28,59,Delayed
+285,User_285,delhi,Restaurant_27,Chinese,811.0,2026-03-28,55,Delivered
+384,User_384,delhi,Restaurant_178,Italian,708.0155393053017,2026-03-28,46,Cancelled
+46,User_46,delhi,Restaurant_377,Fast Food,596.0,2026-03-28,78,Delivered
+233,User_233,delhi,Restaurant_317,Fast Food,386.0,2026-03-28,20,Delivered
+436,User_436,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,55,Cancelled
+540,User_540,delhi,Restaurant_265,Chinese,451.0,,20,Delayed
+827,User_827,,Restaurant_83,Chinese,708.0155393053017,2026-03-28,56,Delivered
+524,User_524,delhi,Restaurant_213,Fast Food,388.0,2026-03-28,37,Delivered
+518,User_518,delhi,Restaurant_76,Chinese,708.0155393053017,2026-03-28,42,Delayed
+959,User_959,mumbai,Restaurant_182,Italian,430.0,2026-03-28,46,Delivered
+542,User_542,delhi,Restaurant_466,Chinese,614.0,,62,Delivered
+44,User_44,delhi,Restaurant_76,Chinese,708.0155393053017,2026-03-28,56,Cancelled
+669,User_669,delhi,Restaurant_279,Fast Food,905.0,2026-03-28,20,Cancelled
+738,User_738,delhi,Restaurant_437,Indian,1144.0,2026-03-28,33,Delivered
+419,User_419,delhi,Restaurant_258,Fast Food,879.0,2026-03-28,31,Cancelled
+336,User_336,delhi,Restaurant_81,Italian,708.0155393053017,2026-03-28,20,Cancelled
+770,User_770,mumbai,Restaurant_363,Italian,708.0155393053017,2026-03-28,20,Cancelled
+395,User_395,delhi,Restaurant_44,Chinese,708.0155393053017,2026-03-28,41,Delayed
+640,User_640,delhi,Restaurant_481,Italian,708.0155393053017,2026-03-28,20,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,31,Delayed
+193,User_193,mumbai,Restaurant_256,Indian,498.0,2026-03-28,41,Delayed
+279,User_279,,Restaurant_174,Italian,863.0,2026-03-28,43,Delayed
+191,User_191,,Restaurant_440,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+976,User_976,delhi,Restaurant_150,Indian,708.0155393053017,2026-03-28,35,Delayed
+758,User_758,delhi,Restaurant_157,Fast Food,708.0155393053017,2026-03-28,33,Delayed
+606,User_606,,Restaurant_84,Fast Food,750.0,,41,Delivered
+558,User_558,mumbai,Restaurant_17,Indian,783.0,2026-03-28,46,Cancelled
+562,User_562,mumbai,Restaurant_376,Indian,708.0155393053017,,46,Cancelled
+298,User_298,mumbai,Restaurant_454,Indian,708.0155393053017,2026-03-28,20,Cancelled
+850,User_850,delhi,Restaurant_76,Chinese,1028.0,2026-03-28,20,Delivered
+823,User_823,mumbai,Restaurant_128,Italian,708.0155393053017,2026-03-28,40,Cancelled
+372,User_372,delhi,Restaurant_409,Italian,708.0155393053017,2026-03-28,60,Cancelled
+274,User_274,delhi,Restaurant_430,Fast Food,292.0,2026-03-28,20,Delayed
+888,User_888,delhi,Restaurant_74,Indian,1164.0,,20,Delivered
+212,User_212,delhi,Restaurant_88,Fast Food,1102.0,2026-03-28,22,Delayed
+35,User_35,mumbai,Restaurant_492,Italian,708.0155393053017,2026-03-28,50,Delivered
+729,User_729,delhi,Restaurant_460,Italian,708.0155393053017,2026-03-28,58,Delivered
+127,User_127,delhi,Restaurant_448,Indian,931.0,2026-03-28,70,Delivered
+647,User_647,mumbai,Restaurant_476,Indian,708.0155393053017,2026-03-28,22,Delivered
+706,User_706,delhi,Restaurant_323,Chinese,370.0,2026-03-28,28,Cancelled
+728,User_728,delhi,Restaurant_315,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+356,User_356,mumbai,Restaurant_143,Italian,967.0,2026-03-28,47,Delivered
+707,User_707,mumbai,Restaurant_10,Italian,708.0155393053017,2026-03-28,52,Delivered
+616,User_616,mumbai,Restaurant_467,Fast Food,708.0155393053017,2026-03-28,62,Delayed
+8,User_8,delhi,Restaurant_106,Fast Food,272.0,,20,Cancelled
+231,User_231,delhi,Restaurant_374,Chinese,979.0,,75,Cancelled
+336,User_336,delhi,Restaurant_215,Chinese,247.0,2026-03-28,35,Delayed
+729,User_729,delhi,Restaurant_460,Italian,708.0155393053017,2026-03-28,30,Delivered
+682,User_682,delhi,Restaurant_19,Italian,1013.0,2026-03-28,20,Delayed
+114,User_114,mumbai,Restaurant_442,Indian,317.0,,77,Cancelled
+685,User_685,mumbai,Restaurant_112,Italian,708.0155393053017,,61,Cancelled
+228,User_228,,Restaurant_172,Indian,708.0155393053017,,45,Cancelled
+541,User_541,mumbai,Restaurant_180,Indian,915.0,2026-03-28,31,Delayed
+964,User_964,delhi,Restaurant_159,Italian,708.0155393053017,2026-03-28,32,Delivered
+710,User_710,delhi,Restaurant_385,Chinese,861.0,2026-03-28,20,Delivered
+462,User_462,mumbai,Restaurant_381,Chinese,566.0,2026-03-28,54,Delayed
+173,User_173,,Restaurant_221,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+682,User_682,delhi,Restaurant_71,Indian,708.0155393053017,2026-03-28,51,Delivered
+387,User_387,delhi,Restaurant_159,Italian,759.0,2026-03-28,21,Cancelled
+525,User_525,mumbai,Restaurant_335,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+738,User_738,delhi,Restaurant_333,Chinese,334.0,2026-03-28,20,Delivered
+822,User_822,delhi,Restaurant_174,Italian,708.0155393053017,2026-03-28,20,Delivered
+427,User_427,delhi,Restaurant_355,Italian,708.0155393053017,2026-03-28,24,Cancelled
+414,User_414,delhi,Restaurant_15,Chinese,733.0,2026-03-28,20,Cancelled
+579,User_579,delhi,Restaurant_146,Chinese,708.0155393053017,2026-03-28,59,Delayed
+576,User_576,delhi,Restaurant_448,Indian,264.0,2026-03-28,20,Delivered
+825,User_825,delhi,Restaurant_293,Italian,708.0155393053017,2026-03-28,48,Delayed
+464,User_464,delhi,Restaurant_424,Fast Food,959.0,2026-03-28,22,Delivered
+186,User_186,delhi,Restaurant_288,Fast Food,388.0,2026-03-28,57,Delayed
+308,User_308,delhi,Restaurant_46,Indian,1179.0,2026-03-28,20,Cancelled
+681,User_681,delhi,Restaurant_149,Chinese,661.0,2026-03-28,45,Delayed
+516,User_516,delhi,Restaurant_426,Fast Food,708.0155393053017,2026-03-28,45,Delivered
+66,User_66,,Restaurant_11,Fast Food,685.0,2026-03-28,20,Delivered
+825,User_825,delhi,Restaurant_95,Indian,458.0,2026-03-28,20,Delivered
+20,User_20,,Restaurant_273,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+564,User_564,delhi,Restaurant_495,Indian,996.0,2026-03-28,28,Cancelled
+527,User_527,delhi,Restaurant_266,Indian,764.0,,20,Delivered
+807,User_807,delhi,Restaurant_163,Fast Food,905.0,2026-03-28,66,Delivered
+889,User_889,mumbai,Restaurant_232,Fast Food,1108.0,2026-03-28,67,Cancelled
+566,User_566,delhi,Restaurant_188,Indian,893.0,2026-03-28,20,Delayed
+868,User_868,delhi,Restaurant_78,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+735,User_735,delhi,Restaurant_489,Fast Food,886.0,2026-03-28,69,Delivered
+453,User_453,delhi,Restaurant_445,Indian,915.0,,51,Delivered
+870,User_870,delhi,Restaurant_144,Fast Food,1101.0,2026-03-28,47,Delayed
+118,User_118,delhi,Restaurant_407,Fast Food,708.0155393053017,2026-03-28,48,Delayed
+587,User_587,delhi,Restaurant_250,Indian,826.0,2026-03-28,46,Delayed
+342,User_342,mumbai,Restaurant_341,Italian,708.0155393053017,2026-03-28,27,Cancelled
+674,User_674,mumbai,Restaurant_286,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+935,User_935,delhi,Restaurant_45,Fast Food,880.0,2026-03-28,37,Delayed
+553,User_553,mumbai,Restaurant_469,Indian,1077.0,,77,Delayed
+2,User_2,delhi,Restaurant_484,Fast Food,972.0,2026-03-28,20,Delivered
+810,User_810,delhi,Restaurant_316,Fast Food,394.0,2026-03-28,20,Cancelled
+867,User_867,delhi,Restaurant_338,Italian,899.0,2026-03-28,23,Delivered
+443,User_443,,Restaurant_316,Fast Food,932.0,2026-03-28,38,Cancelled
+584,User_584,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,48,Delivered
+758,User_758,delhi,Restaurant_242,Chinese,893.0,2026-03-28,20,Cancelled
+656,User_656,delhi,Restaurant_444,Fast Food,723.0,2026-03-28,73,Delayed
+239,User_239,delhi,Restaurant_307,Chinese,339.0,2026-03-28,24,Delayed
+516,User_516,delhi,Restaurant_426,Fast Food,708.0155393053017,2026-03-28,43,Delivered
+430,User_430,delhi,Restaurant_316,Fast Food,1161.0,2026-03-28,31,Cancelled
+558,User_558,mumbai,Restaurant_330,Chinese,891.0,2026-03-28,25,Cancelled
+919,User_919,delhi,Restaurant_78,Fast Food,708.0155393053017,,20,Cancelled
+875,User_875,mumbai,Restaurant_467,Fast Food,450.0,,20,Cancelled
+178,User_178,mumbai,Restaurant_252,Italian,708.0155393053017,2026-03-28,69,Delivered
+620,User_620,mumbai,Restaurant_430,Fast Food,493.0,2026-03-28,56,Delivered
+874,User_874,delhi,Restaurant_178,Italian,708.0155393053017,2026-03-28,65,Delivered
+939,User_939,delhi,Restaurant_32,Fast Food,708.0155393053017,2026-03-28,38,Delayed
+679,User_679,delhi,Restaurant_119,Fast Food,722.0,2026-03-28,25,Delayed
+93,User_93,delhi,Restaurant_144,Fast Food,708.0155393053017,2026-03-28,70,Cancelled
+269,User_269,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,20,Delayed
+786,User_786,delhi,Restaurant_54,Italian,519.0,2026-03-28,20,Cancelled
+122,User_122,,Restaurant_6,Chinese,708.0155393053017,2026-03-28,53,Delayed
+903,User_903,mumbai,Restaurant_289,Italian,266.0,2026-03-28,71,Delayed
+221,User_221,delhi,Restaurant_448,Indian,934.0,2026-03-28,22,Delayed
+647,User_647,mumbai,Restaurant_476,Indian,708.0155393053017,2026-03-28,54,Delivered
+605,User_605,mumbai,Restaurant_286,Chinese,462.0,,76,Delayed
+224,User_224,delhi,Restaurant_74,Indian,708.0155393053017,,20,Cancelled
+949,User_949,delhi,Restaurant_422,Indian,668.0,2026-03-28,74,Delayed
+70,User_70,delhi,Restaurant_311,Indian,913.0,2026-03-28,37,Delivered
+439,User_439,delhi,Restaurant_157,Fast Food,346.0,2026-03-28,20,Cancelled
+73,User_73,mumbai,Restaurant_33,Chinese,597.0,2026-03-28,40,Delayed
+232,User_232,delhi,Restaurant_206,Indian,708.0155393053017,2026-03-28,25,Delayed
+504,User_504,delhi,Restaurant_335,Fast Food,708.0155393053017,2026-03-28,40,Delayed
+41,User_41,mumbai,Restaurant_31,Italian,708.0155393053017,2026-03-28,36,Delayed
+627,User_627,delhi,Restaurant_162,Fast Food,675.0,2026-03-28,46,Cancelled
+683,User_683,delhi,Restaurant_444,Fast Food,708.0155393053017,2026-03-28,21,Delayed
+129,User_129,delhi,Restaurant_476,Indian,326.0,2026-03-28,51,Delivered
+6,User_6,delhi,Restaurant_12,Italian,637.0,,36,Delivered
+443,User_443,,Restaurant_316,Fast Food,932.0,2026-03-28,44,Delivered
+414,User_414,delhi,Restaurant_218,Fast Food,1051.0,2026-03-28,36,Delayed
+685,User_685,mumbai,Restaurant_112,Italian,708.0155393053017,,52,Delivered
+55,User_55,mumbai,Restaurant_388,Chinese,708.0155393053017,2026-03-28,30,Delayed
+609,User_609,delhi,Restaurant_271,Indian,366.0,2026-03-28,56,Delivered
+304,User_304,delhi,Restaurant_80,Indian,708.0155393053017,2026-03-28,32,Delayed
+524,User_524,delhi,Restaurant_201,Indian,648.0,2026-03-28,20,Delayed
+8,User_8,delhi,Restaurant_106,Fast Food,272.0,,22,Cancelled
+841,User_841,delhi,Restaurant_161,Chinese,696.0,,56,Delivered
+281,User_281,,Restaurant_307,Chinese,612.0,2026-03-28,39,Cancelled
+838,User_838,mumbai,Restaurant_190,Italian,708.0155393053017,2026-03-28,38,Delivered
+764,User_764,mumbai,Restaurant_405,Indian,708.0155393053017,2026-03-28,52,Cancelled
+164,User_164,delhi,Restaurant_172,Indian,981.0,2026-03-28,73,Delayed
+504,User_504,delhi,Restaurant_216,Indian,709.0,2026-03-28,47,Delivered
+883,User_883,delhi,Restaurant_182,Italian,708.0155393053017,2026-03-28,56,Delivered
+664,User_664,delhi,Restaurant_121,Indian,708.0155393053017,2026-03-28,20,Delivered
+13,User_13,delhi,Restaurant_225,Fast Food,481.0,2026-03-28,70,Delayed
+197,User_197,delhi,Restaurant_411,Italian,708.0155393053017,2026-03-28,50,Cancelled
+93,User_93,delhi,Restaurant_144,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+246,User_246,delhi,Restaurant_152,Indian,1112.0,2026-03-28,61,Delivered
+639,User_639,delhi,Restaurant_234,Chinese,708.0155393053017,2026-03-28,27,Delayed
+279,User_279,,Restaurant_174,Italian,863.0,2026-03-28,30,Delayed
+875,User_875,mumbai,Restaurant_467,Fast Food,450.0,,26,Delivered
+192,User_192,delhi,Restaurant_112,Italian,586.0,2026-03-28,20,Cancelled
+282,User_282,delhi,Restaurant_228,Indian,708.0155393053017,2026-03-28,32,Delayed
+308,User_308,delhi,Restaurant_46,Indian,1179.0,2026-03-28,23,Cancelled
+71,User_71,delhi,Restaurant_31,Italian,708.0155393053017,,70,Cancelled
+800,User_800,delhi,Restaurant_33,Chinese,1040.0,2026-03-28,58,Delivered
+442,User_442,delhi,Restaurant_117,Italian,708.0155393053017,2026-03-28,20,Cancelled
+344,User_344,delhi,Restaurant_124,Fast Food,708.0155393053017,2026-03-28,23,Cancelled
+437,User_437,delhi,Restaurant_476,Indian,327.0,2026-03-28,24,Delivered
+478,User_478,delhi,Restaurant_313,Fast Food,708.0155393053017,2026-03-28,52,Cancelled
+844,User_844,delhi,Restaurant_54,Italian,449.0,,25,Delayed
+277,User_277,delhi,Restaurant_377,Fast Food,708.0155393053017,2026-03-28,41,Cancelled
+112,User_112,delhi,Restaurant_228,Indian,707.0,2026-03-28,52,Delivered
+968,User_968,delhi,Restaurant_443,Indian,708.0155393053017,2026-03-28,57,Delivered
+284,User_284,delhi,Restaurant_152,Indian,708.0155393053017,2026-03-28,48,Delivered
+171,User_171,mumbai,Restaurant_271,Indian,708.0155393053017,2026-03-28,20,Delivered
+468,User_468,delhi,Restaurant_498,Italian,610.0,2026-03-28,35,Cancelled
+178,User_178,mumbai,Restaurant_267,Chinese,626.0,2026-03-28,44,Cancelled
+906,User_906,,Restaurant_429,Italian,945.0,2026-03-28,20,Cancelled
+906,User_906,,Restaurant_170,Fast Food,239.0,2026-03-28,23,Cancelled
+868,User_868,delhi,Restaurant_51,Chinese,1113.0,2026-03-28,20,Delayed
+929,User_929,delhi,Restaurant_59,Fast Food,263.0,2026-03-28,25,Delivered
+558,User_558,mumbai,Restaurant_453,Italian,625.0,2026-03-28,59,Delayed
+441,User_441,mumbai,Restaurant_39,Indian,708.0155393053017,,20,Delivered
+669,User_669,delhi,Restaurant_7,Indian,708.0155393053017,,45,Delayed
+347,User_347,delhi,Restaurant_182,Italian,593.0,2026-03-28,73,Delayed
+715,User_715,mumbai,Restaurant_145,Indian,806.0,2026-03-28,44,Delivered
+81,User_81,delhi,Restaurant_76,Chinese,708.0155393053017,2026-03-28,24,Cancelled
+830,User_830,delhi,Restaurant_333,Chinese,439.0,2026-03-28,29,Delayed
+665,User_665,delhi,Restaurant_382,Indian,433.0,2026-03-28,20,Delayed
+234,User_234,delhi,Restaurant_255,Indian,1127.0,2026-03-28,32,Cancelled
+828,User_828,delhi,Restaurant_141,Chinese,708.0155393053017,2026-03-28,20,Delivered
+401,User_401,mumbai,Restaurant_431,Indian,708.0155393053017,2026-03-28,71,Delivered
+319,User_319,mumbai,Restaurant_8,Fast Food,827.0,2026-03-28,57,Cancelled
+192,User_192,delhi,Restaurant_109,Chinese,1039.0,2026-03-28,50,Cancelled
+493,User_493,delhi,Restaurant_345,Indian,708.0155393053017,2026-03-28,20,Cancelled
+92,User_92,delhi,Restaurant_32,Fast Food,708.0155393053017,,69,Cancelled
+51,User_51,delhi,Restaurant_250,Indian,708.0155393053017,2026-03-28,42,Cancelled
+265,User_265,delhi,Restaurant_267,Chinese,708.0155393053017,2026-03-28,29,Delivered
+805,User_805,delhi,Restaurant_253,Fast Food,570.0,2026-03-28,20,Delayed
+994,User_994,delhi,Restaurant_69,Chinese,999.0,2026-03-28,41,Cancelled
+36,User_36,delhi,Restaurant_1,Chinese,1072.0,2026-03-28,31,Cancelled
+70,User_70,delhi,Restaurant_311,Indian,913.0,2026-03-28,20,Cancelled
+305,User_305,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,46,Cancelled
+906,User_906,,Restaurant_174,Italian,708.0155393053017,,60,Delayed
+311,User_311,delhi,Restaurant_283,Fast Food,708.0155393053017,2026-03-28,49,Delayed
+919,User_919,delhi,Restaurant_441,Chinese,708.0155393053017,2026-03-28,24,Cancelled
+242,User_242,delhi,Restaurant_259,Fast Food,708.0155393053017,2026-03-28,50,Delivered
+441,User_441,mumbai,Restaurant_137,Chinese,1140.0,,20,Cancelled
+30,User_30,delhi,Restaurant_143,Italian,459.0,2026-03-28,20,Delivered
+560,User_560,delhi,Restaurant_87,Chinese,1130.0,2026-03-28,46,Delayed
+326,User_326,delhi,Restaurant_240,Indian,708.0155393053017,2026-03-28,27,Delayed
+290,User_290,delhi,Restaurant_276,Chinese,766.0,2026-03-28,41,Delayed
+957,User_957,mumbai,Restaurant_388,Chinese,545.0,,60,Delayed
+666,User_666,delhi,Restaurant_173,Fast Food,677.0,2026-03-28,59,Cancelled
+383,User_383,mumbai,Restaurant_220,Italian,903.0,,25,Delayed
+865,User_865,mumbai,Restaurant_118,Italian,708.0155393053017,2026-03-28,26,Cancelled
+436,User_436,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+450,User_450,mumbai,Restaurant_239,Italian,1095.0,,20,Cancelled
+688,User_688,delhi,Restaurant_310,Fast Food,715.0,,20,Delivered
+3,User_3,delhi,Restaurant_233,Italian,708.0155393053017,2026-03-28,20,Cancelled
+274,User_274,delhi,Restaurant_430,Fast Food,292.0,2026-03-28,20,Cancelled
+694,User_694,delhi,Restaurant_261,Fast Food,399.0,2026-03-28,39,Delivered
+257,User_257,delhi,Restaurant_427,Fast Food,708.0155393053017,2026-03-28,74,Delivered
+810,User_810,delhi,Restaurant_326,Chinese,662.0,2026-03-28,23,Cancelled
+875,User_875,mumbai,Restaurant_467,Fast Food,450.0,,33,Delayed
+711,User_711,mumbai,Restaurant_347,Chinese,708.0155393053017,2026-03-28,40,Delivered
+214,User_214,mumbai,Restaurant_270,Indian,708.0155393053017,,40,Cancelled
+104,User_104,delhi,Restaurant_314,Italian,708.0155393053017,2026-03-28,36,Delivered
+666,User_666,delhi,Restaurant_333,Chinese,256.0,2026-03-28,29,Cancelled
+173,User_173,,Restaurant_221,Chinese,708.0155393053017,2026-03-28,20,Delivered
+601,User_601,,Restaurant_339,Chinese,752.0,2026-03-28,21,Cancelled
+761,User_761,delhi,Restaurant_496,Indian,708.0155393053017,2026-03-28,46,Delayed
+256,User_256,delhi,Restaurant_296,Italian,889.0,2026-03-28,64,Delivered
+110,User_110,delhi,Restaurant_341,Italian,794.0,,48,Cancelled
+407,User_407,delhi,Restaurant_407,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+588,User_588,delhi,Restaurant_486,Indian,647.0,,32,Cancelled
+342,User_342,mumbai,Restaurant_67,Italian,708.0155393053017,2026-03-28,51,Delayed
+201,User_201,delhi,Restaurant_262,Chinese,740.0,,72,Cancelled
+990,User_990,delhi,Restaurant_280,Chinese,1189.0,2026-03-28,20,Cancelled
+352,User_352,delhi,Restaurant_69,Chinese,612.0,2026-03-28,25,Cancelled
+13,User_13,delhi,Restaurant_121,Indian,708.0155393053017,2026-03-28,20,Delivered
+59,User_59,delhi,Restaurant_55,Fast Food,708.0155393053017,2026-03-28,44,Delivered
+808,User_808,delhi,Restaurant_351,Fast Food,708.0155393053017,,63,Delivered
+246,User_246,delhi,Restaurant_152,Indian,1112.0,2026-03-28,20,Delivered
+282,User_282,delhi,Restaurant_115,Fast Food,708.0155393053017,2026-03-28,24,Delayed
+848,User_848,mumbai,Restaurant_108,Chinese,708.0155393053017,2026-03-28,52,Delivered
+865,User_865,mumbai,Restaurant_242,Chinese,708.0155393053017,2026-03-28,38,Delivered
+524,User_524,delhi,Restaurant_53,Italian,708.0155393053017,2026-03-28,20,Cancelled
+308,User_308,delhi,Restaurant_46,Indian,1179.0,2026-03-28,37,Cancelled
+349,User_349,delhi,Restaurant_294,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+369,User_369,delhi,Restaurant_408,Chinese,708.0155393053017,2026-03-28,20,Delayed
+257,User_257,delhi,Restaurant_491,Fast Food,888.0,2026-03-28,78,Delivered
+228,User_228,,Restaurant_332,Chinese,708.0155393053017,2026-03-28,47,Cancelled
+960,User_960,delhi,Restaurant_311,Indian,664.0,2026-03-28,20,Delayed
+881,User_881,delhi,Restaurant_26,Chinese,255.0,2026-03-28,20,Delivered
+61,User_61,delhi,Restaurant_208,Italian,708.0155393053017,2026-03-28,34,Cancelled
+292,User_292,delhi,Restaurant_31,Italian,474.0,2026-03-28,37,Cancelled
+823,User_823,mumbai,Restaurant_128,Italian,708.0155393053017,2026-03-28,20,Delivered
+318,User_318,delhi,Restaurant_306,Indian,708.0155393053017,2026-03-28,61,Cancelled
+940,User_940,delhi,Restaurant_251,Chinese,708.0155393053017,2026-03-28,76,Delivered
+846,User_846,delhi,Restaurant_239,Italian,932.0,2026-03-28,51,Delivered
+580,User_580,delhi,Restaurant_309,Chinese,344.0,2026-03-28,20,Delayed
+15,User_15,delhi,Restaurant_422,Indian,708.0155393053017,2026-03-28,71,Delivered
+307,User_307,delhi,Restaurant_58,Chinese,375.0,2026-03-28,20,Delayed
+215,User_215,mumbai,Restaurant_72,Fast Food,348.0,,55,Cancelled
+550,User_550,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,25,Delayed
+198,User_198,mumbai,Restaurant_140,Indian,656.0,2026-03-28,46,Delivered
+694,User_694,delhi,Restaurant_261,Fast Food,399.0,2026-03-28,20,Delivered
+886,User_886,delhi,Restaurant_2,Fast Food,675.0,2026-03-28,35,Cancelled
+741,User_741,,Restaurant_490,Fast Food,700.0,2026-03-28,53,Delivered
+697,User_697,mumbai,Restaurant_309,Chinese,708.0155393053017,2026-03-28,49,Cancelled
+493,User_493,delhi,Restaurant_359,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+881,User_881,delhi,Restaurant_26,Chinese,255.0,2026-03-28,73,Cancelled
+810,User_810,delhi,Restaurant_326,Chinese,662.0,2026-03-28,59,Delayed
+293,User_293,,Restaurant_366,Fast Food,708.0155393053017,2026-03-28,48,Delivered
+554,User_554,delhi,Restaurant_118,Italian,844.0,2026-03-28,54,Delayed
+185,User_185,delhi,Restaurant_375,Chinese,708.0155393053017,2026-03-28,29,Cancelled
+500,User_500,delhi,Restaurant_436,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+153,User_153,delhi,Restaurant_184,Chinese,815.0,2026-03-28,20,Delayed
+451,User_451,,Restaurant_21,Italian,708.0155393053017,2026-03-28,56,Delayed
+366,User_366,delhi,Restaurant_216,Indian,1143.0,,77,Delivered
+377,User_377,delhi,Restaurant_343,Italian,247.0,2026-03-28,67,Delivered
+111,User_111,mumbai,Restaurant_16,Fast Food,708.0155393053017,2026-03-28,70,Delayed
+990,User_990,delhi,Restaurant_332,Chinese,708.0155393053017,2026-03-28,35,Cancelled
+122,User_122,,Restaurant_61,Italian,708.0155393053017,2026-03-28,20,Delivered
+236,User_236,delhi,Restaurant_145,Indian,708.0155393053017,2026-03-28,25,Delivered
+93,User_93,delhi,Restaurant_144,Fast Food,708.0155393053017,2026-03-28,78,Delivered
+573,User_573,delhi,Restaurant_305,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+901,User_901,delhi,Restaurant_76,Chinese,261.0,,56,Delivered
+590,User_590,mumbai,Restaurant_22,Italian,708.0155393053017,2026-03-28,32,Delayed
+352,User_352,delhi,Restaurant_340,Italian,1019.0,2026-03-28,37,Cancelled
+489,User_489,,Restaurant_474,Fast Food,481.0,2026-03-28,20,Delivered
+156,User_156,delhi,Restaurant_458,Chinese,708.0155393053017,2026-03-28,65,Delayed
+436,User_436,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+377,User_377,delhi,Restaurant_411,Italian,708.0155393053017,2026-03-28,70,Cancelled
+339,User_339,mumbai,Restaurant_274,Chinese,708.0155393053017,2026-03-28,39,Delayed
+611,User_611,mumbai,Restaurant_270,Indian,432.0,2026-03-28,20,Cancelled
+903,User_903,mumbai,Restaurant_289,Italian,266.0,2026-03-28,71,Delivered
+165,User_165,delhi,Restaurant_62,Chinese,1081.0,2026-03-28,79,Delivered
+964,User_964,delhi,Restaurant_159,Italian,708.0155393053017,2026-03-28,20,Cancelled
+817,User_817,,Restaurant_43,Italian,708.0155393053017,2026-03-28,31,Delivered
+259,User_259,,Restaurant_432,Fast Food,708.0155393053017,2026-03-28,46,Delivered
+834,User_834,,Restaurant_282,Indian,850.0,2026-03-28,20,Delivered
+428,User_428,mumbai,Restaurant_236,Chinese,912.0,,33,Delayed
+168,User_168,delhi,Restaurant_203,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+150,User_150,delhi,Restaurant_259,Fast Food,1001.0,2026-03-28,58,Delivered
+963,User_963,delhi,Restaurant_192,Indian,708.0155393053017,,20,Delayed
+407,User_407,delhi,Restaurant_407,Fast Food,708.0155393053017,2026-03-28,35,Delivered
+982,User_982,,Restaurant_331,Chinese,708.0155393053017,2026-03-28,53,Delivered
+549,User_549,mumbai,Restaurant_433,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+665,User_665,delhi,Restaurant_396,Fast Food,708.0155393053017,2026-03-28,39,Delivered
+906,User_906,,Restaurant_174,Italian,708.0155393053017,,26,Cancelled
+906,User_906,,Restaurant_88,Fast Food,827.0,2026-03-28,69,Delivered
+228,User_228,,Restaurant_332,Chinese,708.0155393053017,2026-03-28,35,Delivered
+744,User_744,mumbai,Restaurant_23,Chinese,708.0155393053017,2026-03-28,55,Cancelled
+957,User_957,mumbai,Restaurant_170,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+717,User_717,delhi,Restaurant_452,Chinese,708.0155393053017,2026-03-28,45,Delivered
+627,User_627,delhi,Restaurant_72,Fast Food,708.0155393053017,2026-03-28,40,Cancelled
+150,User_150,delhi,Restaurant_259,Fast Food,1001.0,2026-03-28,20,Delivered
+837,User_837,delhi,Restaurant_48,Indian,708.0155393053017,2026-03-28,38,Delivered
+392,User_392,mumbai,Restaurant_326,Chinese,794.0,,35,Delayed
+809,User_809,delhi,Restaurant_382,Indian,708.0155393053017,2026-03-28,78,Delayed
+918,User_918,delhi,Restaurant_276,Chinese,296.0,,28,Delivered
+349,User_349,delhi,Restaurant_294,Fast Food,708.0155393053017,2026-03-28,52,Cancelled
+208,User_208,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,52,Delivered
+27,User_27,mumbai,Restaurant_46,Indian,315.0,2026-03-28,53,Delivered
+432,User_432,mumbai,Restaurant_480,Italian,708.0155393053017,2026-03-28,39,Delivered
+493,User_493,delhi,Restaurant_345,Indian,708.0155393053017,2026-03-28,37,Cancelled
+30,User_30,delhi,Restaurant_143,Italian,459.0,2026-03-28,20,Delayed
+619,User_619,delhi,Restaurant_179,Fast Food,708.0155393053017,2026-03-28,66,Cancelled
+956,User_956,mumbai,Restaurant_242,Chinese,638.0,2026-03-28,48,Cancelled
+249,User_249,delhi,Restaurant_257,Indian,708.0155393053017,2026-03-28,47,Cancelled
+357,User_357,delhi,Restaurant_91,Italian,599.0,2026-03-28,46,Delayed
+60,User_60,mumbai,Restaurant_350,Indian,594.0,2026-03-28,45,Delivered
+906,User_906,,Restaurant_30,Indian,502.0,2026-03-28,43,Delivered
+110,User_110,delhi,Restaurant_463,Indian,526.0,2026-03-28,61,Delivered
+594,User_594,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,30,Delayed
+154,User_154,delhi,Restaurant_252,Italian,910.0,,44,Delayed
+972,User_972,delhi,Restaurant_154,Chinese,708.0155393053017,2026-03-28,28,Delivered
+326,User_326,delhi,Restaurant_498,Italian,708.0155393053017,2026-03-28,20,Cancelled
+976,User_976,delhi,Restaurant_160,Indian,708.0155393053017,2026-03-28,20,Delivered
+904,User_904,mumbai,Restaurant_432,Fast Food,535.0,2026-03-28,59,Delivered
+172,User_172,mumbai,Restaurant_374,Chinese,1058.0,2026-03-28,54,Delivered
+915,User_915,delhi,Restaurant_74,Indian,708.0155393053017,2026-03-28,29,Delayed
+234,User_234,delhi,Restaurant_255,Indian,1127.0,2026-03-28,33,Delayed
+464,User_464,delhi,Restaurant_424,Fast Food,959.0,2026-03-28,27,Cancelled
+671,User_671,delhi,Restaurant_208,Italian,708.0155393053017,,34,Delayed
+153,User_153,delhi,Restaurant_184,Chinese,815.0,2026-03-28,35,Cancelled
+609,User_609,delhi,Restaurant_107,Chinese,708.0155393053017,2026-03-28,31,Delayed
+938,User_938,delhi,Restaurant_94,Fast Food,708.0155393053017,2026-03-28,79,Delivered
+114,User_114,mumbai,Restaurant_442,Indian,317.0,,52,Delivered
+738,User_738,delhi,Restaurant_122,Italian,304.0,,20,Cancelled
+537,User_537,delhi,Restaurant_234,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+869,User_869,delhi,Restaurant_447,Indian,708.0155393053017,2026-03-28,42,Delivered
+295,User_295,delhi,Restaurant_17,Indian,708.0155393053017,2026-03-28,30,Delayed
+560,User_560,delhi,Restaurant_375,Chinese,708.0155393053017,,20,Cancelled
+129,User_129,delhi,Restaurant_476,Indian,326.0,2026-03-28,60,Delayed
+478,User_478,delhi,Restaurant_108,Chinese,708.0155393053017,2026-03-28,21,Delayed
+194,User_194,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,53,Delayed
+560,User_560,delhi,Restaurant_395,Italian,708.0155393053017,2026-03-28,44,Delivered
+104,User_104,delhi,Restaurant_101,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+421,User_421,mumbai,Restaurant_291,Fast Food,679.0,2026-03-28,25,Delayed
+850,User_850,delhi,Restaurant_76,Chinese,1028.0,2026-03-28,36,Cancelled
+773,User_773,delhi,Restaurant_281,Indian,281.0,2026-03-28,20,Delivered
+89,User_89,delhi,Restaurant_363,Italian,708.0155393053017,2026-03-28,30,Delayed
+104,User_104,delhi,Restaurant_314,Italian,708.0155393053017,2026-03-28,54,Cancelled
+198,User_198,mumbai,Restaurant_48,Indian,927.0,2026-03-28,48,Delivered
+403,User_403,delhi,Restaurant_248,Chinese,497.0,2026-03-28,50,Delayed
+564,User_564,delhi,Restaurant_360,Italian,708.0155393053017,2026-03-28,36,Cancelled
+838,User_838,mumbai,Restaurant_175,Chinese,366.0,2026-03-28,46,Delayed
+107,User_107,delhi,Restaurant_231,Chinese,708.0155393053017,2026-03-28,36,Delayed
+741,User_741,,Restaurant_226,Chinese,550.0,,50,Delayed
+999,User_999,delhi,Restaurant_57,Fast Food,403.0,2026-03-28,45,Delivered
+983,User_983,delhi,Restaurant_351,Fast Food,416.0,2026-03-28,64,Delayed
+617,User_617,delhi,Restaurant_265,Chinese,573.0,2026-03-28,47,Delayed
+577,User_577,mumbai,Restaurant_287,Italian,1037.0,2026-03-28,79,Delivered
+896,User_896,mumbai,Restaurant_53,Italian,1026.0,2026-03-28,65,Delivered
+779,User_779,mumbai,Restaurant_125,Chinese,708.0155393053017,2026-03-28,29,Cancelled
+249,User_249,delhi,Restaurant_419,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+185,User_185,delhi,Restaurant_133,Fast Food,690.0,2026-03-28,47,Delivered
+871,User_871,delhi,Restaurant_89,Italian,920.0,2026-03-28,40,Delayed
+716,User_716,mumbai,Restaurant_113,Fast Food,708.0155393053017,2026-03-28,28,Cancelled
+657,User_657,mumbai,Restaurant_131,Italian,527.0,2026-03-28,55,Cancelled
+88,User_88,delhi,Restaurant_347,Chinese,708.0155393053017,2026-03-28,44,Delivered
+482,User_482,delhi,Restaurant_32,Fast Food,708.0155393053017,2026-03-28,57,Delayed
+956,User_956,mumbai,Restaurant_242,Chinese,638.0,2026-03-28,63,Cancelled
+537,User_537,delhi,Restaurant_454,Indian,455.0,2026-03-28,22,Delayed
+334,User_334,delhi,Restaurant_480,Italian,708.0155393053017,2026-03-28,20,Delivered
+616,User_616,mumbai,Restaurant_467,Fast Food,708.0155393053017,2026-03-28,54,Delayed
+204,User_204,delhi,Restaurant_162,Fast Food,708.0155393053017,,76,Cancelled
+685,User_685,mumbai,Restaurant_440,Fast Food,860.0,2026-03-28,35,Cancelled
+867,User_867,delhi,Restaurant_265,Chinese,708.0155393053017,,28,Cancelled
+277,User_277,delhi,Restaurant_1,Chinese,538.0,2026-03-28,20,Delayed
+138,User_138,delhi,Restaurant_377,Fast Food,708.0155393053017,2026-03-28,57,Delivered
+336,User_336,delhi,Restaurant_81,Italian,708.0155393053017,2026-03-28,51,Delivered
+990,User_990,delhi,Restaurant_332,Chinese,708.0155393053017,2026-03-28,43,Delayed
+807,User_807,delhi,Restaurant_170,Fast Food,667.0,2026-03-28,22,Cancelled
+277,User_277,delhi,Restaurant_1,Chinese,538.0,2026-03-28,43,Delivered
+620,User_620,mumbai,Restaurant_430,Fast Food,493.0,2026-03-28,24,Cancelled
+901,User_901,delhi,Restaurant_22,Italian,1037.0,2026-03-28,22,Delivered
+490,User_490,delhi,Restaurant_491,Fast Food,708.0155393053017,2026-03-28,32,Delayed
+719,User_719,delhi,Restaurant_244,Indian,379.0,2026-03-28,24,Delivered
+41,User_41,mumbai,Restaurant_31,Italian,708.0155393053017,2026-03-28,20,Delivered
+629,User_629,delhi,Restaurant_139,Fast Food,1048.0,2026-03-28,51,Delivered
+584,User_584,delhi,Restaurant_376,Indian,1115.0,,31,Delivered
+240,User_240,delhi,Restaurant_449,Indian,843.0,2026-03-28,20,Delivered
+460,User_460,,Restaurant_248,Chinese,535.0,,20,Delayed
+132,User_132,delhi,Restaurant_74,Indian,438.0,2026-03-28,24,Delayed
+104,User_104,delhi,Restaurant_314,Italian,708.0155393053017,2026-03-28,57,Delivered
+157,User_157,mumbai,Restaurant_190,Italian,708.0155393053017,2026-03-28,26,Cancelled
+780,User_780,,Restaurant_439,Indian,647.0,,20,Delivered
+933,User_933,mumbai,Restaurant_238,Chinese,708.0155393053017,2026-03-28,33,Cancelled
+643,User_643,delhi,Restaurant_494,Italian,708.0155393053017,,27,Delayed
+86,User_86,delhi,Restaurant_400,Indian,708.0155393053017,2026-03-28,32,Delivered
+955,User_955,delhi,Restaurant_334,Chinese,578.0,2026-03-28,20,Delivered
+428,User_428,mumbai,Restaurant_224,Indian,961.0,2026-03-28,67,Delayed
+855,User_855,,Restaurant_344,Fast Food,709.0,2026-03-28,64,Delayed
+293,User_293,,Restaurant_384,Fast Food,717.0,2026-03-28,53,Delayed
+976,User_976,delhi,Restaurant_160,Indian,708.0155393053017,2026-03-28,38,Delivered
+625,User_625,mumbai,Restaurant_310,Fast Food,708.0155393053017,2026-03-28,77,Delivered
+373,User_373,delhi,Restaurant_493,Fast Food,650.0,2026-03-28,50,Delivered
+588,User_588,delhi,Restaurant_37,Fast Food,708.0155393053017,2026-03-28,33,Delayed
+560,User_560,delhi,Restaurant_375,Chinese,708.0155393053017,,57,Cancelled
+614,User_614,delhi,Restaurant_68,Chinese,708.0155393053017,2026-03-28,56,Delayed
+641,User_641,delhi,Restaurant_116,Italian,738.0,2026-03-28,20,Delivered
+744,User_744,mumbai,Restaurant_82,Italian,708.0155393053017,2026-03-28,28,Delayed
+450,User_450,mumbai,Restaurant_202,Chinese,346.0,2026-03-28,38,Delayed
+844,User_844,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,47,Cancelled
+711,User_711,mumbai,Restaurant_285,Fast Food,1004.0,2026-03-28,29,Cancelled
+364,User_364,delhi,Restaurant_337,Indian,334.0,2026-03-28,42,Cancelled
+649,User_649,delhi,Restaurant_223,Chinese,708.0155393053017,2026-03-28,50,Delivered
+275,User_275,mumbai,Restaurant_119,Fast Food,857.0,2026-03-28,20,Delayed
+794,User_794,,Restaurant_58,Chinese,708.0155393053017,2026-03-28,58,Delayed
+208,User_208,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,38,Delayed
+100,User_100,mumbai,Restaurant_220,Italian,708.0155393053017,2026-03-28,20,Delayed
+976,User_976,delhi,Restaurant_160,Indian,708.0155393053017,2026-03-28,35,Delayed
+976,User_976,delhi,Restaurant_150,Indian,708.0155393053017,2026-03-28,33,Delayed
+51,User_51,delhi,Restaurant_250,Indian,708.0155393053017,2026-03-28,45,Cancelled
+401,User_401,mumbai,Restaurant_431,Indian,708.0155393053017,2026-03-28,24,Delivered
+726,User_726,mumbai,Restaurant_245,Indian,708.0155393053017,2026-03-28,33,Delayed
+451,User_451,,Restaurant_21,Italian,708.0155393053017,2026-03-28,20,Delayed
+941,User_941,mumbai,Restaurant_369,Indian,708.0155393053017,2026-03-28,20,Delayed
+982,User_982,,Restaurant_474,Fast Food,708.0155393053017,2026-03-28,37,Delivered
+187,User_187,,Restaurant_353,Indian,242.0,2026-03-28,43,Cancelled
+882,User_882,delhi,Restaurant_168,Chinese,708.0155393053017,,20,Cancelled
+571,User_571,delhi,Restaurant_18,Indian,420.0,2026-03-28,37,Cancelled
+418,User_418,mumbai,Restaurant_410,Indian,1119.0,2026-03-28,39,Delivered
+770,User_770,mumbai,Restaurant_272,Fast Food,764.0,2026-03-28,32,Delivered
+961,User_961,delhi,Restaurant_34,Chinese,1149.0,2026-03-28,36,Delayed
+574,User_574,delhi,Restaurant_37,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+997,User_997,mumbai,Restaurant_227,Indian,205.0,2026-03-28,43,Delayed
+542,User_542,delhi,Restaurant_8,Fast Food,894.0,2026-03-28,20,Cancelled
+255,User_255,delhi,Restaurant_162,Fast Food,1182.0,2026-03-28,71,Delayed
+823,User_823,mumbai,Restaurant_128,Italian,708.0155393053017,2026-03-28,23,Cancelled
+83,User_83,,Restaurant_222,Fast Food,708.0155393053017,2026-03-28,79,Delivered
+848,User_848,mumbai,Restaurant_108,Chinese,708.0155393053017,2026-03-28,34,Delivered
+547,User_547,delhi,Restaurant_372,Indian,708.0155393053017,,52,Delayed
+529,User_529,delhi,Restaurant_137,Chinese,708.0155393053017,2026-03-28,51,Cancelled
+616,User_616,mumbai,Restaurant_467,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+507,User_507,mumbai,Restaurant_16,Fast Food,692.0,2026-03-28,53,Delivered
+515,User_515,mumbai,Restaurant_406,Indian,708.0155393053017,2026-03-28,27,Cancelled
+940,User_940,delhi,Restaurant_414,Fast Food,1074.0,2026-03-28,41,Delayed
+822,User_822,delhi,Restaurant_90,Fast Food,409.0,2026-03-28,20,Cancelled
+249,User_249,delhi,Restaurant_419,Fast Food,708.0155393053017,2026-03-28,34,Cancelled
+276,User_276,delhi,Restaurant_18,Indian,708.0155393053017,2026-03-28,58,Delivered
+427,User_427,delhi,Restaurant_446,Chinese,1080.0,2026-03-28,36,Cancelled
+401,User_401,mumbai,Restaurant_328,Indian,638.0,,20,Delivered
+668,User_668,delhi,Restaurant_260,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+810,User_810,delhi,Restaurant_316,Fast Food,394.0,2026-03-28,73,Cancelled
+663,User_663,delhi,Restaurant_210,Indian,708.0155393053017,2026-03-28,32,Delayed
+739,User_739,delhi,Restaurant_452,Chinese,913.0,2026-03-28,20,Delivered
+939,User_939,delhi,Restaurant_150,Indian,634.0,2026-03-28,20,Delivered
+91,User_91,mumbai,Restaurant_455,Fast Food,1127.0,2026-03-28,33,Delayed
+649,User_649,delhi,Restaurant_396,Fast Food,976.0,,40,Delivered
+77,User_77,delhi,Restaurant_303,Italian,424.0,2026-03-28,20,Delayed
+751,User_751,delhi,Restaurant_312,Italian,401.0,2026-03-28,45,Cancelled
+610,User_610,mumbai,Restaurant_475,Chinese,708.0155393053017,2026-03-28,33,Cancelled
+795,User_795,delhi,Restaurant_360,Italian,490.0,2026-03-28,20,Cancelled
+581,User_581,delhi,Restaurant_305,Fast Food,759.0,2026-03-28,33,Delayed
+111,User_111,mumbai,Restaurant_423,Indian,708.0155393053017,2026-03-28,20,Delivered
+603,User_603,mumbai,Restaurant_409,Italian,523.0,2026-03-28,34,Cancelled
+395,User_395,delhi,Restaurant_159,Italian,708.0155393053017,2026-03-28,23,Cancelled
+406,User_406,delhi,Restaurant_295,Italian,971.0,2026-03-28,76,Delivered
+211,User_211,delhi,Restaurant_305,Fast Food,708.0155393053017,2026-03-28,22,Delivered
+981,User_981,delhi,Restaurant_445,Indian,708.0155393053017,2026-03-28,63,Delayed
+751,User_751,delhi,Restaurant_142,Italian,617.0,2026-03-28,31,Delivered
+581,User_581,delhi,Restaurant_26,Chinese,708.0155393053017,2026-03-28,41,Cancelled
+560,User_560,delhi,Restaurant_375,Chinese,708.0155393053017,,45,Cancelled
+39,User_39,delhi,Restaurant_224,Indian,614.0,2026-03-28,62,Delayed
+198,User_198,mumbai,Restaurant_363,Italian,1005.0,,20,Cancelled
+477,User_477,mumbai,Restaurant_441,Chinese,364.0,2026-03-28,20,Delayed
+450,User_450,mumbai,Restaurant_202,Chinese,346.0,2026-03-28,20,Cancelled
+545,User_545,delhi,Restaurant_343,Italian,325.0,2026-03-28,26,Delivered
+293,User_293,,Restaurant_384,Fast Food,717.0,2026-03-28,72,Cancelled
+751,User_751,delhi,Restaurant_312,Italian,401.0,2026-03-28,37,Delivered
+558,User_558,mumbai,Restaurant_330,Chinese,891.0,2026-03-28,26,Delayed
+520,User_520,delhi,Restaurant_313,Fast Food,708.0155393053017,2026-03-28,59,Delayed
+321,User_321,delhi,Restaurant_73,Fast Food,708.0155393053017,2026-03-28,42,Delivered
+179,User_179,mumbai,Restaurant_258,Fast Food,708.0155393053017,,55,Delayed
+764,User_764,mumbai,Restaurant_450,Italian,708.0155393053017,2026-03-28,78,Delivered
+978,User_978,delhi,Restaurant_235,Indian,1038.0,2026-03-28,21,Cancelled
+517,User_517,mumbai,Restaurant_162,Fast Food,834.0,,20,Delayed
+772,User_772,delhi,Restaurant_473,Italian,708.0155393053017,2026-03-28,38,Delayed
+375,User_375,mumbai,Restaurant_406,Indian,827.0,2026-03-28,67,Cancelled
+93,User_93,delhi,Restaurant_219,Fast Food,708.0155393053017,2026-03-28,23,Delayed
+279,User_279,,Restaurant_371,Italian,1025.0,2026-03-28,22,Cancelled
+990,User_990,delhi,Restaurant_332,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+833,User_833,delhi,Restaurant_61,Italian,527.0,2026-03-28,61,Cancelled
+228,User_228,,Restaurant_303,Italian,861.0,2026-03-28,20,Cancelled
+646,User_646,delhi,Restaurant_261,Fast Food,347.0,2026-03-28,20,Delayed
+683,User_683,delhi,Restaurant_335,Fast Food,620.0,2026-03-28,59,Delayed
+768,User_768,delhi,Restaurant_341,Italian,708.0155393053017,2026-03-28,27,Delivered
+608,User_608,delhi,Restaurant_119,Fast Food,386.0,2026-03-28,38,Delayed
+765,User_765,delhi,Restaurant_67,Italian,708.0155393053017,2026-03-28,50,Delayed
+275,User_275,mumbai,Restaurant_119,Fast Food,857.0,2026-03-28,48,Cancelled
+413,User_413,mumbai,Restaurant_95,Indian,608.0,2026-03-28,76,Delivered
+31,User_31,delhi,Restaurant_431,Indian,1139.0,2026-03-28,29,Cancelled
+534,User_534,,Restaurant_402,Chinese,708.0155393053017,2026-03-28,57,Delivered
+528,User_528,mumbai,Restaurant_59,Fast Food,708.0155393053017,2026-03-28,21,Delayed
+460,User_460,,Restaurant_230,Italian,794.0,2026-03-28,20,Delayed
+688,User_688,delhi,Restaurant_23,Chinese,708.0155393053017,2026-03-28,71,Delivered
+377,User_377,delhi,Restaurant_50,Chinese,1139.0,2026-03-28,20,Delivered
+519,User_519,delhi,Restaurant_219,Fast Food,844.0,2026-03-28,49,Delivered
+304,User_304,delhi,Restaurant_80,Indian,708.0155393053017,2026-03-28,54,Delayed
+950,User_950,mumbai,Restaurant_360,Italian,1058.0,2026-03-28,20,Delayed
+181,User_181,delhi,Restaurant_436,Chinese,221.0,2026-03-28,51,Cancelled
+640,User_640,delhi,Restaurant_481,Italian,708.0155393053017,2026-03-28,26,Delivered
+751,User_751,delhi,Restaurant_200,Indian,1043.0,2026-03-28,20,Delayed
+90,User_90,,Restaurant_46,Indian,1032.0,2026-03-28,20,Delayed
+960,User_960,delhi,Restaurant_110,Chinese,710.0,2026-03-28,39,Delivered
+647,User_647,mumbai,Restaurant_96,Fast Food,1197.0,,20,Delivered
+90,User_90,,Restaurant_46,Indian,1032.0,2026-03-28,35,Cancelled
+973,User_973,mumbai,Restaurant_250,Indian,708.0155393053017,2026-03-28,20,Delivered
+593,User_593,delhi,Restaurant_298,Indian,1013.0,2026-03-28,74,Delayed
+206,User_206,delhi,Restaurant_374,Chinese,1075.0,2026-03-28,20,Delivered
+208,User_208,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,29,Delivered
+377,User_377,delhi,Restaurant_398,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+130,User_130,mumbai,Restaurant_192,Indian,209.0,2026-03-28,48,Delayed
+558,User_558,mumbai,Restaurant_17,Indian,783.0,2026-03-28,67,Delivered
+438,User_438,delhi,Restaurant_149,Chinese,964.0,2026-03-28,21,Delayed
+936,User_936,mumbai,Restaurant_285,Fast Food,491.0,,25,Delayed
+523,User_523,mumbai,Restaurant_272,Fast Food,708.0155393053017,2026-03-28,57,Cancelled
+687,User_687,mumbai,Restaurant_431,Indian,466.0,2026-03-28,37,Delayed
+678,User_678,delhi,Restaurant_371,Italian,920.0,2026-03-28,20,Cancelled
+903,User_903,mumbai,Restaurant_281,Indian,291.0,,50,Delayed
+677,User_677,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,50,Delayed
+190,User_190,delhi,Restaurant_120,Fast Food,1046.0,2026-03-28,55,Cancelled
+961,User_961,delhi,Restaurant_34,Chinese,1149.0,2026-03-28,20,Delayed
+129,User_129,delhi,Restaurant_476,Indian,326.0,2026-03-28,20,Delivered
+257,User_257,delhi,Restaurant_491,Fast Food,888.0,2026-03-28,36,Cancelled
+457,User_457,delhi,Restaurant_406,Indian,639.0,2026-03-28,75,Delayed
+800,User_800,delhi,Restaurant_33,Chinese,1040.0,2026-03-28,36,Delivered
+356,User_356,mumbai,Restaurant_143,Italian,967.0,2026-03-28,39,Delayed
+788,User_788,delhi,Restaurant_153,Chinese,708.0155393053017,2026-03-28,51,Delivered
+620,User_620,mumbai,Restaurant_430,Fast Food,493.0,2026-03-28,20,Delivered
+717,User_717,delhi,Restaurant_452,Chinese,708.0155393053017,2026-03-28,43,Cancelled
+527,User_527,delhi,Restaurant_86,Fast Food,275.0,2026-03-28,20,Cancelled
+507,User_507,mumbai,Restaurant_439,Indian,261.0,2026-03-28,20,Cancelled
+449,User_449,mumbai,Restaurant_420,Chinese,708.0155393053017,2026-03-28,26,Cancelled
+994,User_994,delhi,Restaurant_360,Italian,925.0,2026-03-28,20,Delayed
+739,User_739,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,51,Delivered
+268,User_268,delhi,Restaurant_175,Chinese,708.0155393053017,2026-03-28,26,Delayed
+290,User_290,delhi,Restaurant_21,Italian,708.0155393053017,2026-03-28,54,Delivered
+344,User_344,delhi,Restaurant_173,Fast Food,708.0155393053017,2026-03-28,36,Delivered
+844,User_844,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+837,User_837,delhi,Restaurant_48,Indian,708.0155393053017,2026-03-28,35,Cancelled
+352,User_352,delhi,Restaurant_69,Chinese,612.0,2026-03-28,58,Delayed
+674,User_674,mumbai,Restaurant_287,Italian,1159.0,2026-03-28,21,Cancelled
+152,User_152,delhi,Restaurant_61,Italian,232.0,2026-03-28,43,Cancelled
+595,User_595,delhi,Restaurant_309,Chinese,708.0155393053017,2026-03-28,49,Cancelled
+52,User_52,delhi,Restaurant_236,Chinese,708.0155393053017,2026-03-28,44,Delayed
+143,User_143,mumbai,Restaurant_146,Chinese,708.0155393053017,,33,Delivered
+524,User_524,delhi,Restaurant_213,Fast Food,388.0,2026-03-28,20,Delayed
+403,User_403,delhi,Restaurant_201,Indian,1033.0,2026-03-28,20,Cancelled
+833,User_833,delhi,Restaurant_68,Chinese,338.0,2026-03-28,53,Delivered
+865,User_865,mumbai,Restaurant_301,Fast Food,708.0155393053017,2026-03-28,65,Delivered
+935,User_935,delhi,Restaurant_107,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+371,User_371,delhi,Restaurant_147,Italian,708.0155393053017,2026-03-28,43,Delivered
+442,User_442,delhi,Restaurant_120,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+901,User_901,delhi,Restaurant_76,Chinese,261.0,,55,Cancelled
+141,User_141,,Restaurant_253,Fast Food,868.0,2026-03-28,67,Delayed
+127,User_127,delhi,Restaurant_448,Indian,931.0,2026-03-28,49,Cancelled
+519,User_519,delhi,Restaurant_219,Fast Food,844.0,2026-03-28,68,Delivered
+707,User_707,mumbai,Restaurant_272,Fast Food,703.0,2026-03-28,20,Delayed
+903,User_903,mumbai,Restaurant_281,Indian,291.0,,51,Cancelled
+611,User_611,mumbai,Restaurant_41,Chinese,1122.0,2026-03-28,20,Cancelled
+514,User_514,mumbai,Restaurant_210,Indian,1033.0,2026-03-28,24,Cancelled
+430,User_430,delhi,Restaurant_437,Indian,979.0,,20,Cancelled
+123,User_123,delhi,Restaurant_281,Indian,708.0155393053017,2026-03-28,20,Delivered
+109,User_109,delhi,Restaurant_256,Indian,512.0,2026-03-28,25,Delayed
+729,User_729,delhi,Restaurant_457,Chinese,207.0,2026-03-28,24,Delivered
+364,User_364,delhi,Restaurant_294,Fast Food,694.0,2026-03-28,20,Cancelled
+256,User_256,delhi,Restaurant_197,Chinese,340.0,2026-03-28,20,Cancelled
+188,User_188,delhi,Restaurant_207,Chinese,600.0,2026-03-28,43,Delivered
+513,User_513,delhi,Restaurant_50,Chinese,484.0,2026-03-28,20,Delivered
+641,User_641,delhi,Restaurant_116,Italian,738.0,2026-03-28,55,Cancelled
+424,User_424,delhi,Restaurant_258,Fast Food,708.0155393053017,2026-03-28,45,Delayed
+444,User_444,delhi,Restaurant_153,Chinese,708.0155393053017,2026-03-28,67,Delayed
+306,User_306,delhi,Restaurant_151,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+794,User_794,,Restaurant_321,Chinese,556.0,2026-03-28,20,Cancelled
+145,User_145,delhi,Restaurant_83,Chinese,708.0155393053017,2026-03-28,20,Delayed
+782,User_782,,Restaurant_271,Indian,1028.0,2026-03-28,35,Delayed
+764,User_764,mumbai,Restaurant_450,Italian,708.0155393053017,2026-03-28,20,Delivered
+102,User_102,delhi,Restaurant_12,Italian,708.0155393053017,2026-03-28,20,Delayed
+340,User_340,,Restaurant_65,Italian,708.0155393053017,2026-03-28,20,Cancelled
+188,User_188,delhi,Restaurant_194,Chinese,604.0,2026-03-28,59,Cancelled
+184,User_184,,Restaurant_215,Chinese,398.0,2026-03-28,55,Cancelled
+398,User_398,,Restaurant_364,Chinese,443.0,2026-03-28,39,Delayed
+2,User_2,delhi,Restaurant_409,Italian,1095.0,,20,Delivered
+579,User_579,delhi,Restaurant_146,Chinese,708.0155393053017,2026-03-28,46,Cancelled
+156,User_156,delhi,Restaurant_383,Fast Food,322.0,2026-03-28,58,Cancelled
+279,User_279,,Restaurant_383,Fast Food,708.0155393053017,2026-03-28,55,Delivered
+676,User_676,delhi,Restaurant_21,Italian,708.0155393053017,2026-03-28,54,Cancelled
+432,User_432,mumbai,Restaurant_480,Italian,708.0155393053017,2026-03-28,65,Delivered
+291,User_291,mumbai,Restaurant_171,Italian,863.0,2026-03-28,50,Delivered
+699,User_699,delhi,Restaurant_20,Italian,1192.0,2026-03-28,65,Delayed
+257,User_257,delhi,Restaurant_427,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+130,User_130,mumbai,Restaurant_428,Chinese,708.0155393053017,2026-03-28,20,Delivered
+694,User_694,delhi,Restaurant_261,Fast Food,399.0,2026-03-28,26,Cancelled
+577,User_577,mumbai,Restaurant_29,Chinese,361.0,2026-03-28,32,Delivered
+553,User_553,mumbai,Restaurant_317,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+370,User_370,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+664,User_664,delhi,Restaurant_291,Fast Food,341.0,2026-03-28,57,Delivered
+8,User_8,delhi,Restaurant_106,Fast Food,272.0,,37,Delivered
+772,User_772,delhi,Restaurant_473,Italian,708.0155393053017,2026-03-28,34,Cancelled
+541,User_541,mumbai,Restaurant_180,Indian,915.0,2026-03-28,63,Cancelled
+219,User_219,mumbai,Restaurant_266,Indian,708.0155393053017,,22,Delayed
+547,User_547,delhi,Restaurant_84,Fast Food,477.0,2026-03-28,43,Delivered
+76,User_76,delhi,Restaurant_103,Chinese,250.0,2026-03-28,27,Delayed
+619,User_619,delhi,Restaurant_179,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+271,User_271,mumbai,Restaurant_286,Chinese,326.0,,71,Delivered
+935,User_935,delhi,Restaurant_50,Chinese,1000.0,2026-03-28,20,Delayed
+825,User_825,delhi,Restaurant_397,Fast Food,696.0,2026-03-28,20,Delivered
+342,User_342,mumbai,Restaurant_67,Italian,708.0155393053017,2026-03-28,28,Delivered
+595,User_595,delhi,Restaurant_214,Fast Food,905.0,2026-03-28,38,Cancelled
+171,User_171,mumbai,Restaurant_271,Indian,708.0155393053017,2026-03-28,46,Delivered
+387,User_387,delhi,Restaurant_389,Italian,651.0,2026-03-28,59,Delivered
+838,User_838,mumbai,Restaurant_36,Chinese,383.0,2026-03-28,27,Delivered
+7,User_7,delhi,Restaurant_263,Italian,1104.0,2026-03-28,20,Delayed
+305,User_305,mumbai,Restaurant_114,Italian,904.0,2026-03-28,41,Delayed
+580,User_580,delhi,Restaurant_41,Chinese,654.0,2026-03-28,20,Delivered
+517,User_517,mumbai,Restaurant_434,Indian,289.0,2026-03-28,20,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,71,Delivered
+883,User_883,delhi,Restaurant_182,Italian,708.0155393053017,2026-03-28,51,Delivered
+70,User_70,delhi,Restaurant_233,Italian,268.0,2026-03-28,23,Cancelled
+643,User_643,delhi,Restaurant_447,Indian,738.0,2026-03-28,22,Cancelled
+416,User_416,mumbai,Restaurant_230,Italian,708.0155393053017,,26,Cancelled
+888,User_888,delhi,Restaurant_74,Indian,1164.0,,20,Cancelled
+621,User_621,delhi,Restaurant_45,Fast Food,432.0,2026-03-28,47,Cancelled
+960,User_960,delhi,Restaurant_309,Chinese,602.0,2026-03-28,20,Delayed
+405,User_405,delhi,Restaurant_353,Indian,266.0,2026-03-28,48,Cancelled
+906,User_906,,Restaurant_429,Italian,945.0,2026-03-28,20,Delivered
+946,User_946,mumbai,Restaurant_44,Chinese,708.0155393053017,2026-03-28,30,Delivered
+260,User_260,delhi,Restaurant_212,Chinese,708.0155393053017,2026-03-28,47,Delayed
+223,User_223,mumbai,Restaurant_141,Chinese,708.0155393053017,2026-03-28,20,Delivered
+20,User_20,,Restaurant_484,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+381,User_381,delhi,Restaurant_277,Italian,212.0,2026-03-28,20,Delayed
+373,User_373,delhi,Restaurant_493,Fast Food,650.0,2026-03-28,43,Delivered
+738,User_738,delhi,Restaurant_475,Chinese,708.0155393053017,2026-03-28,46,Delivered
+906,User_906,,Restaurant_88,Fast Food,827.0,2026-03-28,20,Delivered
+709,User_709,mumbai,Restaurant_326,Chinese,708.0155393053017,2026-03-28,73,Delayed
+865,User_865,mumbai,Restaurant_160,Indian,708.0155393053017,,20,Delayed
+848,User_848,mumbai,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,31,Cancelled
+246,User_246,delhi,Restaurant_292,Italian,708.0155393053017,2026-03-28,20,Delayed
+442,User_442,delhi,Restaurant_120,Fast Food,708.0155393053017,2026-03-28,51,Cancelled
+580,User_580,delhi,Restaurant_309,Chinese,344.0,2026-03-28,20,Delivered
+240,User_240,delhi,Restaurant_409,Italian,983.0,2026-03-28,67,Cancelled
+226,User_226,delhi,Restaurant_488,Fast Food,323.0,2026-03-28,37,Cancelled
+577,User_577,mumbai,Restaurant_29,Chinese,361.0,2026-03-28,22,Delayed
+302,User_302,delhi,Restaurant_64,Fast Food,708.0155393053017,2026-03-28,26,Delayed
+246,User_246,delhi,Restaurant_448,Indian,708.0155393053017,2026-03-28,22,Cancelled
+653,User_653,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,44,Cancelled
+378,User_378,mumbai,Restaurant_464,Indian,708.0155393053017,2026-03-28,64,Cancelled
+558,User_558,mumbai,Restaurant_360,Italian,764.0,2026-03-28,40,Cancelled
+268,User_268,delhi,Restaurant_175,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+321,User_321,delhi,Restaurant_43,Italian,708.0155393053017,2026-03-28,30,Delayed
+520,User_520,delhi,Restaurant_313,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+622,User_622,,Restaurant_34,Chinese,708.0155393053017,2026-03-28,26,Cancelled
+928,User_928,delhi,Restaurant_344,Fast Food,708.0155393053017,2026-03-28,72,Cancelled
+179,User_179,mumbai,Restaurant_410,Indian,708.0155393053017,2026-03-28,20,Delayed
+153,User_153,delhi,Restaurant_467,Fast Food,808.0,2026-03-28,30,Delayed
+444,User_444,delhi,Restaurant_53,Italian,333.0,2026-03-28,57,Delayed
+953,User_953,delhi,Restaurant_323,Chinese,313.0,2026-03-28,45,Delayed
+773,User_773,delhi,Restaurant_399,Italian,896.0,2026-03-28,42,Delayed
+973,User_973,mumbai,Restaurant_328,Indian,708.0155393053017,2026-03-28,48,Delayed
+665,User_665,delhi,Restaurant_423,Indian,1116.0,2026-03-28,26,Delivered
+600,User_600,mumbai,Restaurant_34,Chinese,951.0,2026-03-28,61,Delivered
+441,User_441,mumbai,Restaurant_497,Fast Food,206.0,2026-03-28,22,Delivered
+20,User_20,,Restaurant_273,Fast Food,708.0155393053017,2026-03-28,57,Delivered
+128,User_128,delhi,Restaurant_293,Italian,708.0155393053017,2026-03-28,33,Delivered
+432,User_432,mumbai,Restaurant_358,Indian,235.0,2026-03-28,44,Cancelled
+441,User_441,mumbai,Restaurant_256,Indian,365.0,2026-03-28,20,Cancelled
+439,User_439,delhi,Restaurant_157,Fast Food,346.0,2026-03-28,78,Delivered
+207,User_207,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+308,User_308,delhi,Restaurant_46,Indian,1179.0,2026-03-28,20,Delivered
+558,User_558,mumbai,Restaurant_360,Italian,764.0,2026-03-28,55,Delivered
+293,User_293,,Restaurant_366,Fast Food,708.0155393053017,2026-03-28,34,Delayed
+283,User_283,delhi,Restaurant_429,Italian,470.0,2026-03-28,20,Cancelled
+360,User_360,delhi,Restaurant_210,Indian,708.0155393053017,,54,Cancelled
+922,User_922,delhi,Restaurant_433,Fast Food,1125.0,2026-03-28,43,Delivered
+136,User_136,delhi,Restaurant_145,Indian,712.0,,42,Delayed
+540,User_540,delhi,Restaurant_265,Chinese,451.0,,20,Delivered
+461,User_461,delhi,Restaurant_246,Fast Food,1096.0,,59,Delivered
+341,User_341,delhi,Restaurant_446,Chinese,708.0155393053017,2026-03-28,53,Delayed
+894,User_894,mumbai,Restaurant_87,Chinese,348.0,2026-03-28,21,Delivered
+477,User_477,mumbai,Restaurant_29,Chinese,708.0155393053017,2026-03-28,20,Delayed
+608,User_608,delhi,Restaurant_119,Fast Food,386.0,2026-03-28,63,Delivered
+412,User_412,,Restaurant_308,Fast Food,708.0155393053017,2026-03-28,27,Cancelled
+412,User_412,,Restaurant_308,Fast Food,708.0155393053017,2026-03-28,73,Cancelled
+179,User_179,mumbai,Restaurant_71,Indian,708.0155393053017,2026-03-28,60,Delivered
+31,User_31,delhi,Restaurant_431,Indian,1139.0,2026-03-28,28,Delayed
+6,User_6,delhi,Restaurant_173,Fast Food,956.0,2026-03-28,20,Cancelled
+321,User_321,delhi,Restaurant_43,Italian,708.0155393053017,2026-03-28,44,Cancelled
+224,User_224,delhi,Restaurant_169,Fast Food,708.0155393053017,,20,Cancelled
+858,User_858,delhi,Restaurant_342,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+190,User_190,delhi,Restaurant_120,Fast Food,1046.0,2026-03-28,54,Cancelled
+86,User_86,delhi,Restaurant_400,Indian,708.0155393053017,2026-03-28,20,Delivered
+752,User_752,mumbai,Restaurant_307,Chinese,999.0,2026-03-28,33,Cancelled
+869,User_869,delhi,Restaurant_141,Chinese,384.0,2026-03-28,48,Delayed
+401,User_401,mumbai,Restaurant_431,Indian,708.0155393053017,2026-03-28,65,Delivered
+46,User_46,delhi,Restaurant_377,Fast Food,596.0,2026-03-28,48,Delayed
+841,User_841,delhi,Restaurant_161,Chinese,696.0,,20,Delayed
+597,User_597,delhi,Restaurant_465,Fast Food,839.0,2026-03-28,37,Delayed
+397,User_397,delhi,Restaurant_324,Italian,708.0155393053017,,73,Cancelled
+239,User_239,delhi,Restaurant_345,Indian,587.0,2026-03-28,44,Delivered
+894,User_894,mumbai,Restaurant_470,Indian,708.0155393053017,,36,Cancelled
+995,User_995,delhi,Restaurant_401,Italian,207.0,,39,Delayed
+990,User_990,delhi,Restaurant_332,Chinese,708.0155393053017,2026-03-28,23,Delayed
+791,User_791,delhi,Restaurant_402,Chinese,708.0155393053017,2026-03-28,54,Cancelled
+714,User_714,delhi,Restaurant_269,Italian,843.0,2026-03-28,56,Delayed
+279,User_279,,Restaurant_383,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+356,User_356,mumbai,Restaurant_26,Chinese,1069.0,2026-03-28,68,Cancelled
+699,User_699,delhi,Restaurant_177,Chinese,480.0,2026-03-28,33,Delivered
+252,User_252,delhi,Restaurant_380,Italian,961.0,,70,Delayed
+765,User_765,delhi,Restaurant_494,Italian,551.0,2026-03-28,39,Cancelled
+444,User_444,delhi,Restaurant_153,Chinese,708.0155393053017,2026-03-28,44,Cancelled
+770,User_770,mumbai,Restaurant_272,Fast Food,764.0,2026-03-28,20,Cancelled
+283,User_283,delhi,Restaurant_381,Chinese,708.0155393053017,2026-03-28,52,Delayed
+851,User_851,mumbai,Restaurant_435,Fast Food,617.0,2026-03-28,20,Cancelled
+427,User_427,delhi,Restaurant_7,Indian,708.0155393053017,2026-03-28,64,Cancelled
+737,User_737,delhi,Restaurant_465,Fast Food,1082.0,2026-03-28,46,Delayed
+751,User_751,delhi,Restaurant_168,Chinese,823.0,2026-03-28,20,Delayed
+278,User_278,,Restaurant_300,Italian,708.0155393053017,2026-03-28,21,Delayed
+216,User_216,,Restaurant_473,Italian,403.0,,57,Delivered
+100,User_100,mumbai,Restaurant_201,Indian,329.0,2026-03-28,79,Delivered
+436,User_436,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,47,Delayed
+682,User_682,delhi,Restaurant_16,Fast Food,929.0,2026-03-28,20,Delayed
+274,User_274,delhi,Restaurant_430,Fast Food,292.0,2026-03-28,34,Delivered
+999,User_999,delhi,Restaurant_472,Indian,847.0,2026-03-28,53,Delivered
+101,User_101,delhi,Restaurant_269,Italian,708.0155393053017,2026-03-28,64,Delivered
+344,User_344,delhi,Restaurant_72,Fast Food,628.0,2026-03-28,20,Cancelled
+366,User_366,delhi,Restaurant_216,Indian,1143.0,,51,Cancelled
+297,User_297,delhi,Restaurant_203,Fast Food,1083.0,2026-03-28,20,Cancelled
+724,User_724,mumbai,Restaurant_19,Italian,1054.0,,32,Cancelled
+734,User_734,delhi,Restaurant_239,Italian,1119.0,2026-03-28,32,Delivered
+430,User_430,delhi,Restaurant_100,Indian,886.0,2026-03-28,36,Cancelled
+337,User_337,mumbai,Restaurant_212,Chinese,260.0,2026-03-28,58,Delivered
+480,User_480,delhi,Restaurant_163,Fast Food,708.0155393053017,2026-03-28,64,Delayed
+723,User_723,,Restaurant_21,Italian,708.0155393053017,,57,Cancelled
+889,User_889,mumbai,Restaurant_232,Fast Food,1108.0,2026-03-28,27,Delivered
+386,User_386,delhi,Restaurant_22,Italian,708.0155393053017,,22,Delayed
+555,User_555,delhi,Restaurant_85,Italian,750.0,2026-03-28,78,Cancelled
+800,User_800,delhi,Restaurant_33,Chinese,1040.0,2026-03-28,20,Delayed
+649,User_649,delhi,Restaurant_155,Italian,861.0,2026-03-28,41,Cancelled
+578,User_578,delhi,Restaurant_251,Chinese,396.0,2026-03-28,31,Cancelled
+706,User_706,delhi,Restaurant_323,Chinese,370.0,2026-03-28,56,Delivered
+998,User_998,delhi,Restaurant_96,Fast Food,808.0,2026-03-28,20,Delivered
+671,User_671,delhi,Restaurant_208,Italian,708.0155393053017,,72,Cancelled
+665,User_665,delhi,Restaurant_382,Indian,433.0,2026-03-28,56,Cancelled
+641,User_641,delhi,Restaurant_116,Italian,738.0,2026-03-28,39,Delayed
+542,User_542,delhi,Restaurant_107,Chinese,415.0,2026-03-28,27,Cancelled
+969,User_969,delhi,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,36,Delivered
+680,User_680,delhi,Restaurant_89,Italian,708.0155393053017,2026-03-28,70,Delayed
+762,User_762,delhi,Restaurant_12,Italian,1116.0,2026-03-28,38,Delivered
+371,User_371,delhi,Restaurant_147,Italian,708.0155393053017,2026-03-28,20,Cancelled
+73,User_73,mumbai,Restaurant_33,Chinese,597.0,2026-03-28,20,Cancelled
+959,User_959,mumbai,Restaurant_182,Italian,430.0,2026-03-28,39,Delivered
+999,User_999,delhi,Restaurant_57,Fast Food,403.0,2026-03-28,20,Delayed
+416,User_416,mumbai,Restaurant_469,Indian,708.0155393053017,2026-03-28,20,Delivered
+289,User_289,delhi,Restaurant_9,Italian,893.0,2026-03-28,57,Cancelled
+588,User_588,delhi,Restaurant_37,Fast Food,708.0155393053017,2026-03-28,66,Delivered
+214,User_214,mumbai,Restaurant_270,Indian,708.0155393053017,,22,Delivered
+477,User_477,mumbai,Restaurant_83,Chinese,708.0155393053017,2026-03-28,20,Delivered
+146,User_146,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,75,Cancelled
+620,User_620,mumbai,Restaurant_430,Fast Food,844.0,2026-03-28,45,Cancelled
+306,User_306,delhi,Restaurant_69,Chinese,974.0,2026-03-28,20,Cancelled
+805,User_805,delhi,Restaurant_38,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+252,User_252,delhi,Restaurant_380,Italian,961.0,,20,Delayed
+51,User_51,delhi,Restaurant_108,Chinese,708.0155393053017,2026-03-28,20,Delivered
+226,User_226,delhi,Restaurant_274,Chinese,708.0155393053017,,49,Cancelled
+20,User_20,,Restaurant_334,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+591,User_591,mumbai,Restaurant_430,Fast Food,708.0155393053017,2026-03-28,74,Delayed
+259,User_259,,Restaurant_198,Chinese,685.0,2026-03-28,27,Delayed
+16,User_16,delhi,Restaurant_164,Indian,708.0155393053017,2026-03-28,29,Cancelled
+673,User_673,delhi,Restaurant_441,Chinese,1121.0,2026-03-28,68,Cancelled
+180,User_180,,Restaurant_202,Chinese,708.0155393053017,2026-03-28,64,Cancelled
+325,User_325,delhi,Restaurant_403,Chinese,646.0,,73,Cancelled
+483,User_483,delhi,Restaurant_325,Italian,1044.0,2026-03-28,70,Delayed
+883,User_883,delhi,Restaurant_247,Indian,516.0,2026-03-28,42,Delivered
+969,User_969,delhi,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,75,Delivered
+671,User_671,delhi,Restaurant_208,Italian,708.0155393053017,,20,Delayed
+409,User_409,mumbai,Restaurant_468,Chinese,708.0155393053017,2026-03-28,75,Cancelled
+709,User_709,mumbai,Restaurant_240,Indian,1083.0,2026-03-28,41,Delivered
+673,User_673,delhi,Restaurant_441,Chinese,1121.0,2026-03-28,60,Delivered
+51,User_51,delhi,Restaurant_135,Chinese,925.0,2026-03-28,20,Delayed
+318,User_318,delhi,Restaurant_271,Indian,313.0,2026-03-28,78,Cancelled
+322,User_322,delhi,Restaurant_241,Indian,708.0155393053017,2026-03-28,75,Delayed
+469,User_469,delhi,Restaurant_107,Chinese,901.0,2026-03-28,37,Delayed
+814,User_814,delhi,Restaurant_31,Italian,708.0155393053017,2026-03-28,70,Delayed
+682,User_682,delhi,Restaurant_187,Fast Food,918.0,2026-03-28,27,Cancelled
+784,User_784,mumbai,Restaurant_94,Fast Food,708.0155393053017,2026-03-28,48,Delivered
+684,User_684,delhi,Restaurant_419,Fast Food,708.0155393053017,2026-03-28,44,Delivered
+754,User_754,mumbai,Restaurant_53,Italian,708.0155393053017,2026-03-28,20,Cancelled
+933,User_933,mumbai,Restaurant_415,Italian,708.0155393053017,2026-03-28,54,Delayed
+391,User_391,mumbai,Restaurant_207,Chinese,1097.0,2026-03-28,46,Cancelled
+256,User_256,delhi,Restaurant_290,Indian,708.0155393053017,2026-03-28,46,Delivered
+963,User_963,delhi,Restaurant_52,Italian,708.0155393053017,2026-03-28,36,Delivered
+482,User_482,delhi,Restaurant_347,Chinese,708.0155393053017,,74,Delivered
+666,User_666,delhi,Restaurant_205,Indian,708.0155393053017,,58,Delivered
+240,User_240,delhi,Restaurant_449,Indian,843.0,2026-03-28,51,Delayed
+333,User_333,delhi,Restaurant_154,Chinese,708.0155393053017,2026-03-28,23,Delayed
+654,User_654,delhi,Restaurant_87,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+639,User_639,delhi,Restaurant_276,Chinese,708.0155393053017,2026-03-28,31,Delayed
+564,User_564,delhi,Restaurant_495,Indian,996.0,2026-03-28,24,Cancelled
+295,User_295,delhi,Restaurant_97,Fast Food,294.0,,22,Delivered
+757,User_757,delhi,Restaurant_94,Fast Food,493.0,2026-03-28,20,Delivered
+653,User_653,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,59,Delayed
+250,User_250,delhi,Restaurant_22,Italian,1031.0,2026-03-28,20,Delivered
+756,User_756,delhi,Restaurant_433,Fast Food,808.0,,58,Cancelled
+185,User_185,delhi,Restaurant_375,Chinese,708.0155393053017,2026-03-28,20,Delayed
+349,User_349,delhi,Restaurant_294,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+921,User_921,mumbai,Restaurant_35,Indian,708.0155393053017,2026-03-28,20,Delayed
+148,User_148,delhi,Restaurant_59,Fast Food,890.0,2026-03-28,20,Delayed
+625,User_625,mumbai,Restaurant_211,Italian,412.0,2026-03-28,62,Delivered
+624,User_624,delhi,Restaurant_43,Italian,326.0,2026-03-28,44,Delayed
+714,User_714,delhi,Restaurant_291,Fast Food,708.0155393053017,2026-03-28,24,Delayed
+334,User_334,delhi,Restaurant_269,Italian,708.0155393053017,2026-03-28,20,Cancelled
+880,User_880,delhi,Restaurant_375,Chinese,708.0155393053017,2026-03-28,57,Delivered
+807,User_807,delhi,Restaurant_170,Fast Food,667.0,2026-03-28,26,Delayed
+3,User_3,delhi,Restaurant_250,Indian,611.0,2026-03-28,30,Delayed
+35,User_35,mumbai,Restaurant_19,Italian,708.0155393053017,,20,Delayed
+666,User_666,delhi,Restaurant_205,Indian,708.0155393053017,,20,Delayed
+690,User_690,delhi,Restaurant_3,Italian,708.0155393053017,2026-03-28,50,Cancelled
+224,User_224,delhi,Restaurant_169,Fast Food,708.0155393053017,,72,Delayed
+674,User_674,mumbai,Restaurant_287,Italian,1159.0,2026-03-28,39,Delayed
+259,User_259,,Restaurant_329,Chinese,525.0,2026-03-28,73,Cancelled
+321,User_321,delhi,Restaurant_416,Fast Food,527.0,2026-03-28,51,Delayed
+127,User_127,delhi,Restaurant_38,Fast Food,538.0,2026-03-28,71,Cancelled
+626,User_626,mumbai,Restaurant_316,Fast Food,708.0155393053017,2026-03-28,70,Delivered
+336,User_336,delhi,Restaurant_215,Chinese,247.0,2026-03-28,20,Delivered
+534,User_534,,Restaurant_265,Chinese,708.0155393053017,,22,Delivered
+640,User_640,delhi,Restaurant_386,Indian,708.0155393053017,2026-03-28,20,Delivered
+265,User_265,delhi,Restaurant_267,Chinese,708.0155393053017,2026-03-28,36,Delivered
+409,User_409,mumbai,Restaurant_468,Chinese,708.0155393053017,2026-03-28,20,Delivered
+702,User_702,delhi,Restaurant_41,Chinese,250.0,2026-03-28,57,Delayed
+281,User_281,,Restaurant_135,Chinese,708.0155393053017,2026-03-28,52,Delayed
+608,User_608,delhi,Restaurant_119,Fast Food,386.0,2026-03-28,52,Delayed
+28,User_28,mumbai,Restaurant_293,Italian,708.0155393053017,2026-03-28,30,Delayed
+770,User_770,mumbai,Restaurant_363,Italian,708.0155393053017,2026-03-28,47,Delayed
+346,User_346,,Restaurant_390,Chinese,943.0,2026-03-28,20,Cancelled
+677,User_677,delhi,Restaurant_177,Chinese,708.0155393053017,2026-03-28,48,Delayed
+227,User_227,delhi,Restaurant_249,Indian,576.0,2026-03-28,45,Delayed
+693,User_693,delhi,Restaurant_254,Indian,708.0155393053017,2026-03-28,20,Delivered
+61,User_61,delhi,Restaurant_343,Italian,708.0155393053017,2026-03-28,20,Delayed
+994,User_994,delhi,Restaurant_213,Fast Food,507.0,2026-03-28,35,Delivered
+969,User_969,delhi,Restaurant_106,Fast Food,708.0155393053017,2026-03-28,37,Cancelled
+13,User_13,delhi,Restaurant_225,Fast Food,481.0,2026-03-28,20,Cancelled
+513,User_513,delhi,Restaurant_50,Chinese,484.0,2026-03-28,74,Cancelled
+408,User_408,delhi,Restaurant_220,Italian,708.0155393053017,2026-03-28,20,Delivered
+178,User_178,mumbai,Restaurant_213,Fast Food,708.0155393053017,2026-03-28,37,Delayed
+969,User_969,delhi,Restaurant_382,Indian,690.0,2026-03-28,50,Cancelled
+165,User_165,delhi,Restaurant_62,Chinese,1081.0,2026-03-28,27,Delayed
+121,User_121,delhi,Restaurant_118,Italian,812.0,2026-03-28,40,Delayed
+884,User_884,,Restaurant_120,Fast Food,708.0155393053017,2026-03-28,26,Delivered
+627,User_627,delhi,Restaurant_452,Chinese,1127.0,2026-03-28,38,Cancelled
+882,User_882,delhi,Restaurant_66,Indian,708.0155393053017,,20,Cancelled
+344,User_344,delhi,Restaurant_199,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+994,User_994,delhi,Restaurant_213,Fast Food,507.0,2026-03-28,55,Delivered
+146,User_146,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,49,Delayed
+356,User_356,mumbai,Restaurant_101,Fast Food,863.0,2026-03-28,57,Delivered
+116,User_116,delhi,Restaurant_472,Indian,708.0155393053017,2026-03-28,58,Delivered
+794,User_794,,Restaurant_321,Chinese,556.0,2026-03-28,56,Delayed
+919,User_919,delhi,Restaurant_118,Italian,862.0,2026-03-28,27,Cancelled
+747,User_747,delhi,Restaurant_224,Indian,708.0155393053017,2026-03-28,20,Cancelled
+470,User_470,mumbai,Restaurant_178,Italian,679.0,2026-03-28,23,Delayed
+755,User_755,delhi,Restaurant_266,Indian,248.0,2026-03-28,43,Delivered
+830,User_830,delhi,Restaurant_333,Chinese,439.0,2026-03-28,61,Delayed
+322,User_322,delhi,Restaurant_241,Indian,708.0155393053017,2026-03-28,68,Delayed
+2,User_2,delhi,Restaurant_34,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+940,User_940,delhi,Restaurant_463,Indian,286.0,2026-03-28,42,Delayed
+67,User_67,delhi,Restaurant_471,Indian,809.0,2026-03-28,20,Cancelled
+186,User_186,delhi,Restaurant_238,Chinese,835.0,2026-03-28,25,Cancelled
+620,User_620,mumbai,Restaurant_165,Chinese,708.0155393053017,2026-03-28,51,Delivered
+173,User_173,,Restaurant_221,Chinese,708.0155393053017,2026-03-28,56,Delayed
+388,User_388,delhi,Restaurant_71,Indian,438.0,2026-03-28,38,Delivered
+60,User_60,mumbai,Restaurant_391,Chinese,894.0,2026-03-28,48,Delivered
+960,User_960,delhi,Restaurant_309,Chinese,602.0,2026-03-28,49,Delayed
+880,User_880,delhi,Restaurant_66,Indian,1039.0,,62,Delayed
+609,User_609,delhi,Restaurant_107,Chinese,708.0155393053017,2026-03-28,40,Cancelled
+567,User_567,delhi,Restaurant_310,Fast Food,454.0,2026-03-28,56,Cancelled
+401,User_401,mumbai,Restaurant_431,Indian,708.0155393053017,2026-03-28,28,Cancelled
+537,User_537,delhi,Restaurant_338,Italian,680.0,2026-03-28,45,Cancelled
+235,User_235,delhi,Restaurant_418,Italian,255.0,2026-03-28,38,Delivered
+179,User_179,mumbai,Restaurant_71,Indian,708.0155393053017,2026-03-28,20,Delivered
+810,User_810,delhi,Restaurant_316,Fast Food,394.0,2026-03-28,45,Cancelled
+810,User_810,delhi,Restaurant_316,Fast Food,394.0,2026-03-28,75,Delayed
+624,User_624,delhi,Restaurant_320,Fast Food,708.0155393053017,2026-03-28,21,Delayed
+844,User_844,delhi,Restaurant_54,Italian,449.0,,28,Cancelled
+842,User_842,mumbai,Restaurant_434,Indian,708.0155393053017,2026-03-28,20,Cancelled
+964,User_964,delhi,Restaurant_159,Italian,708.0155393053017,2026-03-28,50,Cancelled
+35,User_35,mumbai,Restaurant_461,Italian,708.0155393053017,2026-03-28,20,Cancelled
+992,User_992,mumbai,Restaurant_201,Indian,1133.0,,20,Delivered
+17,User_17,delhi,Restaurant_53,Italian,318.0,2026-03-28,72,Delivered
+349,User_349,delhi,Restaurant_294,Fast Food,708.0155393053017,2026-03-28,50,Delivered
+905,User_905,mumbai,Restaurant_253,Fast Food,738.0,2026-03-28,54,Cancelled
+987,User_987,delhi,Restaurant_161,Chinese,708.0155393053017,2026-03-28,60,Cancelled
+51,User_51,delhi,Restaurant_250,Indian,708.0155393053017,2026-03-28,50,Cancelled
+647,User_647,mumbai,Restaurant_96,Fast Food,1197.0,,57,Delayed
+550,User_550,delhi,Restaurant_434,Indian,708.0155393053017,2026-03-28,56,Delayed
+980,User_980,mumbai,Restaurant_420,Chinese,708.0155393053017,2026-03-28,20,Delivered
+681,User_681,delhi,Restaurant_149,Chinese,661.0,2026-03-28,75,Cancelled
+542,User_542,delhi,Restaurant_107,Chinese,415.0,2026-03-28,46,Delayed
+744,User_744,mumbai,Restaurant_82,Italian,708.0155393053017,2026-03-28,55,Delayed
+451,User_451,,Restaurant_353,Indian,1055.0,2026-03-28,66,Delayed
+282,User_282,delhi,Restaurant_115,Fast Food,708.0155393053017,2026-03-28,26,Delivered
+414,User_414,delhi,Restaurant_15,Chinese,733.0,2026-03-28,54,Delivered
+710,User_710,delhi,Restaurant_104,Fast Food,708.0155393053017,2026-03-28,24,Delayed
+928,User_928,delhi,Restaurant_344,Fast Food,708.0155393053017,2026-03-28,33,Delivered
+133,User_133,delhi,Restaurant_245,Indian,291.0,,54,Delivered
+643,User_643,delhi,Restaurant_494,Italian,708.0155393053017,,77,Cancelled
+330,User_330,mumbai,Restaurant_81,Italian,291.0,2026-03-28,20,Delivered
+800,User_800,delhi,Restaurant_33,Chinese,1040.0,2026-03-28,39,Cancelled
+316,User_316,,Restaurant_441,Chinese,449.0,2026-03-28,51,Cancelled
+975,User_975,,Restaurant_280,Chinese,991.0,2026-03-28,70,Cancelled
+451,User_451,,Restaurant_91,Italian,757.0,2026-03-28,35,Delayed
+949,User_949,delhi,Restaurant_188,Indian,708.0155393053017,,20,Delayed
+786,User_786,delhi,Restaurant_11,Fast Food,346.0,2026-03-28,48,Delayed
+947,User_947,delhi,Restaurant_1,Chinese,310.0,2026-03-28,20,Cancelled
+873,User_873,delhi,Restaurant_67,Italian,708.0155393053017,,45,Cancelled
+577,User_577,mumbai,Restaurant_287,Italian,1037.0,2026-03-28,36,Cancelled
+479,User_479,delhi,Restaurant_383,Fast Food,708.0155393053017,2026-03-28,34,Delayed
+764,User_764,mumbai,Restaurant_486,Indian,806.0,2026-03-28,40,Cancelled
+130,User_130,mumbai,Restaurant_192,Indian,209.0,2026-03-28,20,Delivered
+93,User_93,delhi,Restaurant_144,Fast Food,708.0155393053017,2026-03-28,71,Delayed
+679,User_679,delhi,Restaurant_89,Italian,356.0,2026-03-28,38,Delivered
+317,User_317,delhi,Restaurant_94,Fast Food,206.0,2026-03-28,59,Delivered
+62,User_62,,Restaurant_211,Italian,237.0,2026-03-28,37,Cancelled
+717,User_717,delhi,Restaurant_367,Chinese,773.0,2026-03-28,35,Cancelled
+620,User_620,mumbai,Restaurant_165,Chinese,708.0155393053017,2026-03-28,37,Delayed
+605,User_605,mumbai,Restaurant_268,Fast Food,708.0155393053017,2026-03-28,21,Delivered
+486,User_486,mumbai,Restaurant_488,Fast Food,753.0,2026-03-28,22,Delayed
+619,User_619,delhi,Restaurant_183,Indian,708.0155393053017,2026-03-28,40,Delivered
+305,User_305,mumbai,Restaurant_346,Chinese,708.0155393053017,2026-03-28,34,Delivered
+219,User_219,mumbai,Restaurant_496,Indian,708.0155393053017,2026-03-28,57,Cancelled
+364,User_364,delhi,Restaurant_337,Indian,334.0,2026-03-28,20,Delayed
+406,User_406,delhi,Restaurant_346,Chinese,894.0,2026-03-28,20,Delivered
+193,User_193,mumbai,Restaurant_256,Indian,498.0,2026-03-28,20,Delayed
+191,User_191,,Restaurant_440,Fast Food,708.0155393053017,2026-03-28,34,Delivered
+534,User_534,,Restaurant_265,Chinese,708.0155393053017,,59,Cancelled
+980,User_980,mumbai,Restaurant_374,Chinese,416.0,2026-03-28,20,Delayed
+901,User_901,delhi,Restaurant_103,Chinese,708.0155393053017,2026-03-28,32,Delayed
+393,User_393,delhi,Restaurant_198,Chinese,926.0,2026-03-28,42,Cancelled
+874,User_874,delhi,Restaurant_395,Italian,708.0155393053017,2026-03-28,43,Delivered
+482,User_482,delhi,Restaurant_347,Chinese,708.0155393053017,,71,Delivered
+412,User_412,,Restaurant_142,Italian,708.0155393053017,2026-03-28,20,Delayed
+529,User_529,delhi,Restaurant_192,Indian,1191.0,2026-03-28,49,Delivered
+949,User_949,delhi,Restaurant_434,Indian,657.0,2026-03-28,46,Cancelled
+679,User_679,delhi,Restaurant_89,Italian,356.0,2026-03-28,20,Delayed
+919,User_919,delhi,Restaurant_375,Chinese,254.0,2026-03-28,20,Cancelled
+880,User_880,delhi,Restaurant_66,Indian,1039.0,,75,Delayed
+762,User_762,delhi,Restaurant_12,Italian,1116.0,2026-03-28,49,Delivered
+485,User_485,mumbai,Restaurant_341,Italian,708.0155393053017,2026-03-28,27,Cancelled
+319,User_319,mumbai,Restaurant_459,Italian,708.0155393053017,2026-03-28,20,Delayed
+620,User_620,mumbai,Restaurant_165,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+529,User_529,delhi,Restaurant_137,Chinese,708.0155393053017,2026-03-28,37,Cancelled
+972,User_972,delhi,Restaurant_154,Chinese,708.0155393053017,2026-03-28,20,Delayed
+192,User_192,delhi,Restaurant_8,Fast Food,1031.0,2026-03-28,20,Delayed
+929,User_929,delhi,Restaurant_196,Indian,708.0155393053017,2026-03-28,21,Delivered
+250,User_250,delhi,Restaurant_29,Chinese,708.0155393053017,2026-03-28,41,Delivered
+406,User_406,delhi,Restaurant_441,Chinese,1001.0,2026-03-28,49,Delayed
+130,User_130,mumbai,Restaurant_192,Indian,209.0,2026-03-28,24,Delivered
+841,User_841,delhi,Restaurant_182,Italian,262.0,2026-03-28,20,Cancelled
+649,User_649,delhi,Restaurant_155,Italian,861.0,2026-03-28,54,Cancelled
+128,User_128,delhi,Restaurant_435,Fast Food,1099.0,2026-03-28,45,Delivered
+899,User_899,mumbai,Restaurant_233,Italian,293.0,2026-03-28,55,Delayed
+585,User_585,mumbai,Restaurant_48,Indian,627.0,2026-03-28,56,Delayed
+366,User_366,delhi,Restaurant_216,Indian,1143.0,,28,Delivered
+567,User_567,delhi,Restaurant_166,Indian,708.0155393053017,2026-03-28,22,Delayed
+548,User_548,mumbai,Restaurant_210,Indian,675.0,2026-03-28,32,Delivered
+753,User_753,delhi,Restaurant_56,Italian,647.0,2026-03-28,20,Cancelled
+28,User_28,mumbai,Restaurant_59,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+293,User_293,,Restaurant_449,Indian,820.0,2026-03-28,38,Delivered
+381,User_381,delhi,Restaurant_416,Fast Food,686.0,,29,Delivered
+421,User_421,mumbai,Restaurant_376,Indian,497.0,2026-03-28,37,Cancelled
+3,User_3,delhi,Restaurant_190,Italian,1180.0,2026-03-28,46,Delayed
+252,User_252,delhi,Restaurant_494,Italian,708.0155393053017,2026-03-28,20,Delivered
+745,User_745,delhi,Restaurant_439,Indian,740.0,2026-03-28,31,Delivered
+881,User_881,delhi,Restaurant_200,Indian,889.0,2026-03-28,28,Cancelled
+265,User_265,delhi,Restaurant_40,Italian,626.0,2026-03-28,32,Delivered
+2,User_2,delhi,Restaurant_484,Fast Food,972.0,2026-03-28,53,Cancelled
+236,User_236,delhi,Restaurant_35,Indian,708.0155393053017,2026-03-28,27,Cancelled
+680,User_680,delhi,Restaurant_284,Indian,708.0155393053017,2026-03-28,74,Delayed
+242,User_242,delhi,Restaurant_259,Fast Food,708.0155393053017,2026-03-28,33,Delivered
+90,User_90,,Restaurant_219,Fast Food,1032.0,2026-03-28,65,Delivered
+487,User_487,delhi,Restaurant_35,Indian,557.0,2026-03-28,20,Delivered
+302,User_302,delhi,Restaurant_64,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+468,User_468,delhi,Restaurant_498,Italian,610.0,2026-03-28,77,Delivered
+391,User_391,mumbai,Restaurant_225,Fast Food,708.0155393053017,,53,Cancelled
+847,User_847,delhi,Restaurant_291,Fast Food,610.0,2026-03-28,20,Delayed
+242,User_242,delhi,Restaurant_259,Fast Food,708.0155393053017,2026-03-28,27,Cancelled
+326,User_326,delhi,Restaurant_498,Italian,708.0155393053017,2026-03-28,58,Delivered
+676,User_676,delhi,Restaurant_21,Italian,708.0155393053017,2026-03-28,35,Delayed
+789,User_789,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,61,Delivered
+961,User_961,delhi,Restaurant_34,Chinese,1149.0,2026-03-28,20,Cancelled
+838,User_838,mumbai,Restaurant_175,Chinese,366.0,2026-03-28,32,Delayed
+168,User_168,delhi,Restaurant_203,Fast Food,708.0155393053017,2026-03-28,39,Delayed
+827,User_827,,Restaurant_83,Chinese,708.0155393053017,2026-03-28,55,Delayed
+747,User_747,delhi,Restaurant_224,Indian,708.0155393053017,2026-03-28,43,Delivered
+132,User_132,delhi,Restaurant_74,Indian,438.0,2026-03-28,51,Cancelled
+459,User_459,delhi,Restaurant_408,Chinese,708.0155393053017,2026-03-28,35,Cancelled
+499,User_499,delhi,Restaurant_476,Indian,415.0,2026-03-28,57,Delivered
+422,User_422,,Restaurant_305,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+12,User_12,delhi,Restaurant_104,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+865,User_865,mumbai,Restaurant_160,Indian,708.0155393053017,,35,Delayed
+578,User_578,delhi,Restaurant_373,Chinese,1119.0,2026-03-28,20,Delayed
+844,User_844,delhi,Restaurant_378,Fast Food,708.0155393053017,2026-03-28,32,Cancelled
+507,User_507,mumbai,Restaurant_439,Indian,261.0,2026-03-28,70,Cancelled
+198,User_198,mumbai,Restaurant_140,Indian,656.0,2026-03-28,54,Delivered
+964,User_964,delhi,Restaurant_69,Chinese,708.0155393053017,2026-03-28,20,Delayed
+502,User_502,,Restaurant_98,Italian,708.0155393053017,2026-03-28,20,Delivered
+665,User_665,delhi,Restaurant_223,Chinese,1005.0,2026-03-28,34,Delayed
+593,User_593,delhi,Restaurant_298,Indian,1013.0,2026-03-28,20,Delayed
+354,User_354,delhi,Restaurant_90,Fast Food,838.0,2026-03-28,27,Delayed
+587,User_587,delhi,Restaurant_49,Chinese,708.0155393053017,2026-03-28,27,Delivered
+995,User_995,delhi,Restaurant_401,Italian,207.0,,24,Delivered
+441,User_441,mumbai,Restaurant_256,Indian,365.0,2026-03-28,55,Cancelled
+577,User_577,mumbai,Restaurant_57,Fast Food,574.0,2026-03-28,46,Cancelled
+974,User_974,delhi,Restaurant_47,Italian,248.0,2026-03-28,20,Cancelled
+500,User_500,delhi,Restaurant_370,Chinese,551.0,2026-03-28,31,Cancelled
+256,User_256,delhi,Restaurant_197,Chinese,340.0,2026-03-28,29,Delivered
+995,User_995,delhi,Restaurant_401,Italian,207.0,,28,Delivered
+587,User_587,delhi,Restaurant_49,Chinese,708.0155393053017,2026-03-28,69,Cancelled
+682,User_682,delhi,Restaurant_16,Fast Food,929.0,2026-03-28,26,Delayed
+408,User_408,delhi,Restaurant_178,Italian,533.0,2026-03-28,20,Cancelled
+376,User_376,delhi,Restaurant_437,Indian,708.0155393053017,2026-03-28,29,Delayed
+729,User_729,delhi,Restaurant_38,Fast Food,980.0,2026-03-28,59,Cancelled
+819,User_819,mumbai,Restaurant_47,Italian,264.0,,52,Delayed
+427,User_427,delhi,Restaurant_446,Chinese,1080.0,2026-03-28,31,Delivered
+432,User_432,mumbai,Restaurant_42,Chinese,933.0,2026-03-28,20,Cancelled
+597,User_597,delhi,Restaurant_374,Chinese,708.0155393053017,2026-03-28,20,Delivered
+524,User_524,delhi,Restaurant_385,Chinese,1077.0,2026-03-28,20,Delivered
+46,User_46,delhi,Restaurant_53,Italian,708.0155393053017,2026-03-28,20,Delivered
+249,User_249,delhi,Restaurant_393,Italian,725.0,2026-03-28,41,Delayed
+158,User_158,delhi,Restaurant_294,Fast Food,1053.0,2026-03-28,72,Delayed
+673,User_673,delhi,Restaurant_191,Indian,798.0,2026-03-28,27,Delayed
+830,User_830,delhi,Restaurant_333,Chinese,439.0,2026-03-28,44,Delivered
+207,User_207,delhi,Restaurant_478,Fast Food,708.0155393053017,2026-03-28,60,Delivered
+869,User_869,delhi,Restaurant_311,Indian,1022.0,2026-03-28,31,Cancelled
+904,User_904,mumbai,Restaurant_432,Fast Food,535.0,2026-03-28,21,Cancelled
+789,User_789,delhi,Restaurant_270,Indian,708.0155393053017,2026-03-28,73,Delayed
+738,User_738,delhi,Restaurant_312,Italian,784.0,2026-03-28,51,Delivered
+824,User_824,delhi,Restaurant_340,Italian,708.0155393053017,2026-03-28,34,Cancelled
+455,User_455,,Restaurant_68,Chinese,708.0155393053017,2026-03-28,73,Delayed
+450,User_450,mumbai,Restaurant_239,Italian,1095.0,,20,Delayed
+880,User_880,delhi,Restaurant_66,Indian,1039.0,,42,Delivered
+783,User_783,delhi,Restaurant_194,Chinese,708.0155393053017,2026-03-28,63,Delayed
+535,User_535,delhi,Restaurant_24,Fast Food,708.0155393053017,2026-03-28,36,Cancelled
+436,User_436,delhi,Restaurant_288,Fast Food,708.0155393053017,2026-03-28,20,Delayed
+457,User_457,delhi,Restaurant_55,Fast Food,708.0155393053017,2026-03-28,34,Delivered
+905,User_905,mumbai,Restaurant_451,Fast Food,605.0,2026-03-28,44,Delayed
+686,User_686,delhi,Restaurant_389,Italian,1102.0,2026-03-28,38,Delivered
+81,User_81,delhi,Restaurant_76,Chinese,708.0155393053017,2026-03-28,42,Delayed
+749,User_749,mumbai,Restaurant_376,Indian,837.0,2026-03-28,20,Cancelled
+588,User_588,delhi,Restaurant_37,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+606,User_606,,Restaurant_307,Chinese,708.0155393053017,2026-03-28,20,Cancelled
+957,User_957,mumbai,Restaurant_85,Italian,790.0,2026-03-28,20,Cancelled
+714,User_714,delhi,Restaurant_291,Fast Food,708.0155393053017,2026-03-28,33,Cancelled
+965,User_965,,Restaurant_477,Indian,534.0,2026-03-28,23,Delayed
+7,User_7,delhi,Restaurant_263,Italian,1104.0,2026-03-28,46,Delivered
+699,User_699,delhi,Restaurant_177,Chinese,480.0,2026-03-28,33,Cancelled
+827,User_827,,Restaurant_129,Fast Food,910.0,2026-03-28,30,Delivered
+273,User_273,delhi,Restaurant_162,Fast Food,923.0,2026-03-28,31,Delivered
+598,User_598,delhi,Restaurant_96,Fast Food,674.0,2026-03-28,20,Cancelled
+773,User_773,delhi,Restaurant_281,Indian,281.0,2026-03-28,25,Delayed
+77,User_77,delhi,Restaurant_303,Italian,424.0,2026-03-28,72,Cancelled
+932,User_932,mumbai,Restaurant_298,Indian,708.0155393053017,2026-03-28,20,Delivered
+876,User_876,delhi,Restaurant_136,Fast Food,708.0155393053017,2026-03-28,20,Cancelled
+588,User_588,delhi,Restaurant_367,Chinese,708.0155393053017,2026-03-28,57,Cancelled
+649,User_649,delhi,Restaurant_155,Italian,861.0,2026-03-28,60,Delivered
+4,User_4,delhi,Restaurant_351,Fast Food,708.0155393053017,2026-03-28,34,Delivered
+451,User_451,,Restaurant_353,Indian,1055.0,2026-03-28,33,Delivered
+259,User_259,,Restaurant_329,Chinese,525.0,2026-03-28,20,Cancelled
+257,User_257,delhi,Restaurant_427,Fast Food,708.0155393053017,2026-03-28,39,Delayed
+225,User_225,delhi,Restaurant_129,Fast Food,1160.0,2026-03-28,58,Delivered
+104,User_104,delhi,Restaurant_379,Fast Food,708.0155393053017,2026-03-28,28,Delayed
+962,User_962,delhi,Restaurant_152,Indian,708.0155393053017,2026-03-28,28,Delivered
+480,User_480,delhi,Restaurant_163,Fast Food,708.0155393053017,2026-03-28,20,Delivered
+652,User_652,delhi,Restaurant_355,Italian,777.0,2026-03-28,33,Delivered
+276,User_276,delhi,Restaurant_88,Fast Food,400.0,,78,Delayed
+563,User_563,delhi,Restaurant_365,Italian,708.0155393053017,2026-03-28,39,Delayed
+184,User_184,,Restaurant_215,Chinese,398.0,2026-03-28,36,Delivered
+923,User_923,delhi,Restaurant_458,Chinese,708.0155393053017,2026-03-28,42,Delivered
+13,User_13,delhi,Restaurant_121,Indian,708.0155393053017,2026-03-28,51,Delivered
+307,User_307,delhi,Restaurant_58,Chinese,375.0,2026-03-28,30,Delivered
+61,User_61,delhi,Restaurant_208,Italian,708.0155393053017,2026-03-28,41,Delayed
+527,User_527,delhi,Restaurant_266,Indian,764.0,,36,Cancelled
+15,User_15,delhi,Restaurant_422,Indian,708.0155393053017,2026-03-28,47,Cancelled
+678,User_678,delhi,Restaurant_371,Italian,920.0,2026-03-28,43,Delayed
+5,User_5,mumbai,Restaurant_330,Chinese,779.0,2026-03-28,34,Delivered
+973,User_973,mumbai,Restaurant_250,Indian,708.0155393053017,2026-03-28,20,Cancelled
+444,User_444,delhi,Restaurant_221,Chinese,708.0155393053017,2026-03-28,54,Delivered
+738,User_738,delhi,Restaurant_122,Italian,304.0,,46,Delayed
+40,User_40,,Restaurant_330,Chinese,708.0155393053017,2026-03-28,26,Delayed
+192,User_192,delhi,Restaurant_8,Fast Food,1031.0,2026-03-28,41,Delayed
+891,User_891,,Restaurant_36,Chinese,708.0155393053017,2026-03-28,78,Delivered
+331,User_331,mumbai,Restaurant_103,Chinese,659.0,,20,Delayed
+537,User_537,delhi,Restaurant_454,Indian,455.0,2026-03-28,52,Delivered
+569,User_569,delhi,Restaurant_110,Chinese,429.0,2026-03-28,25,Cancelled
+647,User_647,mumbai,Restaurant_476,Indian,708.0155393053017,2026-03-28,21,Delayed
+681,User_681,delhi,Restaurant_149,Chinese,661.0,2026-03-28,55,Cancelled
+292,User_292,delhi,Restaurant_31,Italian,474.0,2026-03-28,29,Cancelled
+444,User_444,delhi,Restaurant_221,Chinese,708.0155393053017,2026-03-28,20,Delayed
+877,User_877,delhi,Restaurant_425,Fast Food,247.0,2026-03-28,32,Delivered
+414,User_414,delhi,Restaurant_274,Chinese,577.0,2026-03-28,44,Cancelled
+991,User_991,delhi,Restaurant_198,Chinese,708.0155393053017,,27,Delivered
+165,User_165,delhi,Restaurant_233,Italian,224.0,2026-03-28,40,Cancelled
+857,User_857,delhi,Restaurant_255,Indian,708.0155393053017,2026-03-28,45,Cancelled
+823,User_823,mumbai,Restaurant_494,Italian,848.0,2026-03-28,20,Delayed
+948,User_948,mumbai,Restaurant_287,Italian,605.0,,55,Delivered
+393,User_393,delhi,Restaurant_214,Fast Food,731.0,2026-03-28,29,Delayed
+234,User_234,delhi,Restaurant_255,Indian,1127.0,2026-03-28,51,Delayed
+912,User_912,delhi,Restaurant_457,Chinese,526.0,2026-03-28,20,Delayed
+480,User_480,delhi,Restaurant_392,Fast Food,482.0,2026-03-28,72,Cancelled
